@@ -1,0 +1,597 @@
+•hx
+stops(Ä id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddresspostcodearrival_timesdeparture_timesroute_start	route_end
+route_daystyperoute_frequenciesroute_schedule	timetable	longitudelatitude"
+5"
+37"
+38"
+50"
+56"
+59"
+60"
+61"
+62"
+64"
+65"
+66"
+78"
+79"
+Over"
+68,78"
+Colne"
+Manea"
+Mepal"
+Reach"
+Soham"
+Church"
+Earith"
+Friday"
+Monday"
+Public"
+Pymoor"
+School"
+Sutton"
+Upware"
+Wicken"	
+#9E6828"	
+Aldreth"	
+Burwell"	
+CB6 1JU"	
+CB6 1LT"	
+CB6 1NL"	
+CB6 1SB"	
+CB6 2AL"	
+CB6 2ED"	
+CB6 2HP"	
+CB6 2LQ"	
+CB6 2QQ"	
+CB6 2ST"	
+CB6 2XB"	
+CB6 3HA"	
+CB6 3JY"	
+CB6 3LW"	
+CB6 3LY"	
+CB6 3PQ"	
+CB6 3QE"	
+CB6 3RD"	
+CB6 3RU"	
+CB6 3TA"	
+CB6 3TZ"	
+CB7 4SH"	
+CB7 4UN"	
+CB7 5AG"	
+CB7 5TL"	
+CB7 5XR"	
+CB7 5YT"	
+CB7 5ZR"	
+Rampton"	
+Tuesday"	
+Village"	
+Witcham"
+
+09:30:00"
+
+09:45:00"
+
+10:00:00"
+
+10:10:00"
+
+10:15:00"
+
+10:25:00"
+
+10:30:00"
+
+10:40:00"
+
+10:45:00"
+
+10:55:00"
+
+11:00:00"
+
+11:10:00"
+
+11:15:00"
+
+11:20:00"
+
+11:30:00"
+
+11:35:00"
+
+11:40:00"
+
+11:45:00"
+
+11:55:00"
+
+12:00:00"
+
+12:10:00"
+
+12:15:00"
+
+12:30:00"
+
+12:35:00"
+
+12:40:00"
+
+12:50:00"
+
+13:00:00"
+
+13:05:00"
+
+13:10:00"
+
+13:25:00"
+
+13:40:00"
+
+13:45:00"
+
+14:00:00"
+
+14:15:00"
+
+14:20:00"
+
+14:30:00"
+
+14:35:00"
+
+14:40:00"
+
+14:45:00"
+
+15:00:00"
+
+15:10:00"
+
+15:15:00"
+
+15:20:00"
+
+15:25:00"
+
+15:30:00"
+
+15:40:00"
+
+15:45:00"
+
+15:55:00"
+
+16:00:00"
+
+16:10:00"
+
+16:20:00"
+
+16:25:00"
+
+16:30:00"
+
+17:00:00"
+
+CB24 1AU"
+
+CB24 3DH"
+
+CB24 3DY"
+
+CB24 4SA"
+
+CB24 5PD"
+
+CB24 5PU"
+
+CB24 5SB"
+
+CB24 8QB"
+
+CB24 8QW"
+
+CB25 0DR"
+
+CB25 0JD"
+
+CB25 9HW"
+
+Crescent"
+
+PE15 0HD"
+
+PE15 0JA"
+
+PE16 6NJ"
+
+PE28 3JF"
+
+PE28 3LZ"
+
+PE28 3PX"
+
+PE28 3QH"
+
+PE28 3XN"
+
+Route C5"
+
+Route F2"
+
+Route F3"
+
+Route F4"
+
+Route F5"
+
+Route H3"
+
+Stretham"
+
+Stuntney"
+
+Swavesey"
+
+The Dale"
+
+Thursday"
+
+West End"
+	Ash Grove"
+	Cambridge"
+	Chatteris"
+	Cottenham"
+	E10000003"
+	Haddenham"
+	Route C12"
+	Route C15"
+	Route F16"
+	Route F19"
+	Route F23"
+	Route F24"
+	Route H25"
+	Somersham"
+	The Green"
+	Wednesday"
+	Wentworth"
+	Wilburton"
+	Witchford"
+
+Bluntisham"
+
+Chettisham"
+
+Fair Green"
+
+Littleport"
+
+Northstowe"
+
+The Hamlet"
+Beach Court"
+Church Road"
+Hazel Court"
+High Street"
+Longstanton"
+Lyons Court"
+Main Street"
+Meadowcroft"
+Prickwillow"
+Upware Road"
+Anchor Court"
+Bakery Close"
+Village Hall"
+Camping Close"
+Hilton Street"
+Old Phone box"
+Thistle Green"
+Village Green"
+Cambridge Road"
+Cambridgeshire"
+Festival Close"
+Little Downham"
+Prentice Close"
+Queen Adeliade"
+Townsend Manor"
+Little Thetford"
+Franklin Gardens"
+New Orchard Park"
+Nr Social Centre"
+Thursday,Tuesday"
+Victoria Gardens"
+Wheatley Cresent"
+09:30:00,13:50:00"
+10:00:00,14:30:00"
+10:05:00,14:40:00"
+10:45:00,15:30:00"
+10:50:00,15:40:00"
+11:30:00,16:30:00"
+Brooklands Centre"
+Littlefield Close"
+Route H11,Route H25"
+FREQ=MONTHLY;BYDAY=1FR"
+FREQ=MONTHLY;BYDAY=1TH"
+FREQ=MONTHLY;BYDAY=1TU"
+FREQ=MONTHLY;BYDAY=1WE"
+FREQ=MONTHLY;BYDAY=2FR"
+FREQ=MONTHLY;BYDAY=3FR"
+FREQ=MONTHLY;BYDAY=3MO"
+FREQ=MONTHLY;BYDAY=3TU"
+FREQ=MONTHLY;BYDAY=4TH"
+FREQ=MONTHLY;BYDAY=4TU"
+FREQ=MONTHLY;BYDAY=4WE"
+Village Hall, East St."
+2026-01-01T00:00:00.000Z"
+2026-12-31T00:00:00.000Z"
+Elm Court, Drings Close."
+The Green, Willingham Rd."
+Bus Shelter, Whybrows Lane"
+66 Greenfields/ School Road"
+Windsor Court, Springfield."
+Cambridgeshire Mobile Library"(
+&School, Mepal, Cambridgeshire, CB6 2AL"*
+(Crescent, Soham, Cambridgeshire, CB7 5AG"-
++Fair Green, Reach, Cambridgeshire, CB25 0JD".
+,Ash Grove, Burwell, Cambridgeshire, CB25 0DR".
+,High Street, Manea, Cambridgeshire, PE15 0JA".
+,Main Street, Pymoor, Cambridgeshire, CB6 2ED".
+,The Green, Rampton, Cambridgeshire, CB24 8QB".
+,Upware Road, Upware, Cambridgeshire, CB7 5ZR".
+,West End, Witchford, Cambridgeshire, CB6 2HP"/
+-FREQ=MONTHLY;BYDAY=2TH,FREQ=MONTHLY;BYDAY=4TH"/
+-High Street, Aldreth, Cambridgeshire, CB6 3PQ"/
+-High Street, Witcham, Cambridgeshire, CB6 2LQ"/
+-Hilton Street, Over, Cambridgeshire, CB24 5PU"/
+-Village Hall, Wicken, Cambridgeshire, CB7 5XR"0
+.Hazel Court, Stretham, Cambridgeshire, CB6 3LY"0
+.Meadowcroft, Stretham, Cambridgeshire, CB6 3JY"0
+.Townsend Manor, Soham, Cambridgeshire, CB7 5YT"1
+/Church Road, Wentworth, Cambridgeshire, CB6 3QE"1
+/Festival Close, Manea, Cambridgeshire, PE15 0HD"1
+/The Dale, Longstanton, Cambridgeshire, CB24 3DH"1
+/The Green, Northstowe, Cambridgeshire, CB24 1AU"1
+/The Hamlet, Chettisham, Cambridgeshire, CB6 1SB"2
+0Bakery Close, Wilburton, Cambridgeshire, CB6 3RD"2
+0Beach Court, Littleport, Cambridgeshire, CB6 1JU"2
+0Church, Little Thetford, Cambridgeshire, CB6 3HA"2
+0Lyons Court, Chatteris, Cambridgeshire, PE16 6NJ"2
+0Village, Queen Adeliade, Cambridgeshire, CB7 4SH"3
+1Anchor Court, Littleport, Cambridgeshire, CB6 1NL"3
+1Cambridge Road, Stretham, Cambridgeshire, CB6 3LW"3
+1Camping Close, Haddenham, Cambridgeshire, CB6 3TA"3
+1Camping Close, Haddenham, Cambridgeshire, CB6 3TZ"3
+1Thistle Green, Swavesey, Cambridgeshire, CB24 4SA"4
+2Brooklands Centre, Sutton, Cambridgeshire, CB6 2QQ"4
+2Village Green, Cambridge, Cambridgeshire, CB25 9HW"5
+3Nr Social Centre, Stuntney, Cambridgeshire, CB7 5TL"5
+3Old Phone box, Prickwillow, Cambridgeshire, CB7 4UN"6
+4Victoria Gardens, Witchford, Cambridgeshire, CB6 2XB"7
+5Franklin Gardens, Cottenham, Cambridgeshire, CB24 8QW"7
+5Littlefield Close, Wilburton, Cambridgeshire, CB6 3RU"7
+5New Orchard Park, Littleport, Cambridgeshire, CB6 1LT"7
+5Prentice Close, Longstanton, Cambridgeshire, CB24 3DY"7
+5Village Hall, Little Downham, Cambridgeshire, CB6 2ST"8
+6Wheatley Cresent, Bluntisham, Cambridgeshire, PE28 3XN"9
+7Village Hall, East St., Colne, Cambridgeshire, PE28 3LZ":
+8Elm Court, Drings Close., Over, Cambridgeshire, CB24 5SB";
+9The Green, Willingham Rd., Over, Cambridgeshire, CB24 5PD">
+<Bus Shelter, Whybrows Lane, Earith, Cambridgeshire, PE28 3PX"?
+=66 Greenfields/ School Road, Earith, Cambridgeshire, PE28 3QH"@
+>Fri Dec 11 2026 14:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 11 2026 14:35:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 11 2026 15:20:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 18 2026 10:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 18 2026 10:40:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 18 2026 11:10:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 18 2026 13:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 18 2026 14:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Fri Dec 18 2026 15:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Mon Dec 21 2026 09:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Thu Dec 24 2026 13:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 15 2026 09:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 15 2026 10:10:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 22 2026 09:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 22 2026 11:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 22 2026 12:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 22 2026 13:05:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 22 2026 14:40:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 22 2026 15:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 23 2026 10:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 23 2026 10:55:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 23 2026 11:20:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 23 2026 12:10:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 23 2026 14:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 23 2026 14:30:00 GMT+0000 (Coordinated Universal Time)"B
+@Windsor Court, Springfield., Somersham, Cambridgeshire, PE28 3JF"
+}Thu Dec 10 2026 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Dec 24 2026 13:50:00 GMT+0000 (Coordinated Universal Time)"
+}Thu Dec 10 2026 10:05:00 GMT+0000 (Coordinated Universal Time),Thu Dec 24 2026 14:40:00 GMT+0000 (Coordinated Universal Time)"
+}Thu Dec 10 2026 10:50:00 GMT+0000 (Coordinated Universal Time),Thu Dec 24 2026 15:40:00 GMT+0000 (Coordinated Universal Time)"é
+ãhttps://www.cambridgeshire.gov.uk/residents/libraries-leisure-culture/libraries/visit-a-library/mobile-libraries/find-a-mobile-library-stop"	≈è1w-J@"	ÊËÒ{√?"	6<ΩR>J@"	êΩﬁ˝Ò¬?"	û^)Àœ?"	_{fIÄä?"	m±ü∆?"	"‡™‘Ï”?"	"˝ˆu‡ú°?"	$óˇê~+J@"	&S£í:J@"	&pÎnûÍ“?"	'fΩ =J@"	* ∆3h,J@"	0Å[wÛTß?"	2ïÒÔ3“?"	8íL,J@"	:#J{É7J@"	:Ø±KToΩ?"	;‰f∏üø?"	<ÉÜ˛	.‘?"	CÎ‚6:J@"	E*å--J@"	Fîˆ_(J@"	J+á’?"	J+á.J@"	M2rˆ¥œ?"	N(D¿!4J@"	RIùÄ&:J@"	R’Q˜9J@"	_)À«"J@"	aTR'†1J@"	bÑh„$J@"	g’Áj+6J@"	iW!Â'’¬?"	jMÛéS4J@"	k`´ã√…?"	l	˘†g#J@"	l!»A	3…?"	mêIFŒ¬∆?"	s¢]Öîüî?"	wÛTá‹∑?"	xºW≠LÃ?"	}–≥Yı1J@"	á¢@ü»sø"	Ä`éø∑©?"	Ç®˚ §6ë?"	É¿ °E&J@"	ÑOØî-J@"	Ñ”Ç}1J@"	Öô∂e-J@"	çÓ v¶–…?"	éH(J@"	ëõ·|~Ã?"	ì©ÇQI%J@"	ì∆hUMÄ?"	ïö=–
+”?"	ñ&•†€K∆?"	ú¢#π¸'J@"	ûACˇ3J@"	¢¥7¯¬$J@"	¶∏™Ïª"÷?"	¨s»^Ô∆?"	≠¿ê’≠û—?"	≤à◊ıæ?"	≤c#ØÎ’?"	Ω·¥‡Eè?"	≈è1w-1J@"	«∫∏ç(J@"	À«∫∏-J@"	À¯˜"J@"	ÕÃÃÃÃ,J@"	–Ú<∏;kß?"	’	h"l0J@"	‹Fx$J@"	ﬁìáÖZ”‘?"	‡÷›<’!À?"	·ì©Ç1J@"	ÂÚ“o'J@"	Ê"æ≥^»?"	ÊÆ%‰É.J@"	Ëj+ˆó-J@"	ËŸ¨˙\5J@"	È}„kœ,”?"	È‘ïœÚ<®?"	Íï≤q,J@"	Î≤◊ªü?"	Îsµ˚Àæ?"	ÓÎ¿9#*J@"	ÓÎ¿9#:J@"	Ô_{fI–?"	ÛÏ£SW∆?"	ˆz˜«{’“?"	¯6˝Ÿèq?"	˘È∑Ø#J@"	˝áÙ€◊-J@" " Ç" Ö" Ü" è" ê" í" ï" ò" ö" õ" ú" ù" †" ©" Ø" µ" ∑" ∑" ∏" ª" ª" Ω" ¡" ≈" ≈" ∆"  " Œ" œ" ÷" €" €" ‹" ·" ‚" ‰" Á" Ë" È" Í" Ï" Ó" Ô" " Ú" Ù" ˇ" ˇKA æ• Óù≈ù	¬
+ïé{\`ÁËó„©ºÈÏ"	oÍ6H= »é Óù≈ù	∆
+ÅÖbiÁË?›º˚ø"	– ùJ? ±
+ê Óù≈ù	∑
+õàáquÁË®‹ºÀ⁄"	¶¯I? üí Óù≈ù	Ì
+¶∏àVZÁË®ﬁºöÄ"	b∏G< ß	è Óù≈ù	
+Ô&nvÁË®ﬁºœÿ"	¯∆J? ´£ Óù≈ù	ÿ
+è*BPÁË?‰¨º˝Ë"	ÆŒG< ¢ë Óù≈ù	µ
+A˙)FHÁË€ºæ¯"	‹íH= ∏ë Óù≈ù	≥
+©Ä2BDÁË€ºˆÓ"	⁄⁄I> Àí Óù≈ù	Ê
+öâQTÁË®ﬁºˇ÷"	‰Œ#J? ûí Óù≈ù	—
+¨ôåLOÁË®ﬁºÙÇ"	∫æ%I> ¨í Óù≈ù	Î
+ùäbdÁË®ﬁºìΩ"	“ä&I> §í Óù≈ù	Ï
+ûãemÁË®ﬁº≈é"	¢‰%MB π⁄ Óù≈ù	Í
+ú|“”ÁËó¯πºÂ‘"	÷¯1MB √⁄ Óù≈ù	È
+õ~‘’ÁËó¯∫º¬Ò"	Æí2MB ®⁄ Óù≈ù	¿
+˚}÷◊ÁËœ¯ªºÎÅ"	à‡2K@ ∂ü Óù≈ù	ß
+∞ÉxltÁËﬂ°ºÍ›"	í	Ü:K@ Ãü Óù≈ù	»
+∂ózfjÁËﬂ†ºÖá"	™Ä<K@ ≤ü Óù≈ù	ñ
+∂ÇybeÁËﬂüºëõ"	–Í<H= °	è Óù≈ù	µ
+ ˘1NUÁË®ﬁºî∆"	Ù÷*I> Æ	è Óù≈ù	ø
+ûå5CFÁË®ﬁºﬂú"	‰ö%I> ∞	è Óù≈ù	ø
+ûç6GLÁË®ﬁº¿Ô"	¯†&I> ©	è Óù≈ù	Ω
+™Ö3Z^ÁË®ﬁºò”"	‰ê'G< ∑ç Óù≈ù	ß
+>ıjrÁË€ºÊÛ"	≤é9I>  ç Óù≈ù	Ã
+úîÄeiÁË€º–˘"	æ™:G= £é Óù≈ù	µ
+ÛÜjsÁË?›º√…"	ñ J? ≥¢ Óù≈ù	∏
+Ù'hkÁË‡¶ºŸ"	‹$¬K@ «¢ Óù≈ù	æ
+«ò+nvÁË‡ßº¡Œ"	ò,‘K@ Õ£ Óù≈ù	ò
+´˜(goÁË?‰∞º„ä"	Ï#‘K@ ¬£ Óù≈ù	–
+´ì,pwÁË?‰±º·‹"	“$≤K@ ™¢ Óù≈ù	≤
+ØÜ"DHÁË‡¢º»«"	Ë5ƒK@ •¢ Óù≈ù	º
+Øä$ILÁË‡£ºƒ“"	÷8ÆK@ ª¢ Óù≈ù	Õ
+Øñ#MRÁË‡§º—ñ"	¥9∆K@ ∫¢ Óù≈ù	±
+≠Ñ%acÁË‡•º¸ﬁ"	ê2ÊJ? ƒ£ Óù≈ù	@
+…â7]_ÁË?‰Øºı‡"	ñ6åK@ Ω£ Óù≈ù	Œ
+îë:SWÁË?‰≠ºÃÜ"	‰3òK@ ø£ Óù≈ù	¡
+∫í8X[ÁË?‰Æº˛è"	Æ>÷I> Ø	è Óù≈ù	Ÿ
+™ï4WYÁË®ﬁº‰Ì"	∞ Ë%LA ≠§ Óù≈ù	ƒ
+ìã/KMÁË®Â≥ºâÕ"	Ã&Ê(I> †	è Óù≈ù	¥
+ì˝0fiÁË®ﬁºÁÑ"	†(–'K@ ¥§ Óù≈ù	
+Àá-DJÁË®Â≤º◊ç"	å-“#I> µ	è Óù≈ù	π
+ì˛.beÁË®ﬁºÚí"	ƒ(º(K@ ¡§ Óù≈ù	ª
+ˆ=OUÁË®Â¥ºóã"	™.é4K@ ¿§ Óù≈ù	 
+ˇ<eiÁË®Â∑º’ "	˛;∆(K@ º§ Óù≈ù	Ñ
+9bdÁË®Â∂º˙ï"	¸>Í-K@ …§ Óù≈ù	æ
+¸;VZÁË®Âµºê˜"	∆6Í2K@ ∆° Óù≈ù	Æ
+ÒÇEHÁË?‚´ºô€"	 5˙>K@ ¶° Óù≈ù	ô
+!ÚÅBDÁË?‚™ºà‚"	û;æ=LA ≈† Óù≈ù	√
+öêÉBJÁË·®ºåÉ"	‘"∆@†3x
+trips(Ä idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+Church"
+Lay-by"
+School"	
+Village"
+
+Crescent"
+
+The Dale"
+
+West End"
+	Ash Grove"
+	The Green"
+
+11 High St"
+
+Fair Green"
+
+Longmeadow"
+
+The Hamlet"
+Beach Court"
+Church Road"
+Hazel Court"
+High Street"
+Lyons Court"
+Main Street"
+Meadowcroft"
+Mill Street"
+Upware Road"
+Anchor Court"
+Bakery Close"
+Village Hall"
+Warboys Road"
+Camping Close"
+Church Street"
+Hilton Street"
+Old Phone box"
+Pettitts Lane"
+Thistle Green"
+Village Green"
+Wrights Close"
+Cambridge Road"
+Festival Close"
+Prentice Close"
+Townsend Manor"
+Victoria House"
+Community Centre"
+Franklin Gardens"
+New Orchard Park"
+Nr Social Centre"
+Wheatley Cresent"
+Brooklands Centre"
+Littlefield Close"
+Coles Lane/High Street"
+Ferryboat Inn car park"
+Village Hall, East St."
+Elm Court, Drings Close."
+The Green, Willingham Rd."
+Bus Shelter, Whybrows Lane"
+66 Greenfields/ School Road"
+Old Post Office, Church St."
+Windsor Court, Springfield."%
+#Doddington Court, Sanctuary Housing" Q" `" " Ä" Ä+" Ä." Å" Å" Ç" É" É" É" Ñ" Ö" Ö" Ö" Ö" Ü" Ü" Ü" Ü" à" â" ä" äS" äè" ã" ã" å" å" å" å?" é" é" è" ê" ë" í" ì" ì" î" î" ï" ï" ï" ï" ñ1" ó" ó" óm" ò" ò" ò" òJ" ö" ö" õ" ú" ú" ù" ü" †" °" °"" °'" °~" ¢" ¢?" ¢J" §" •" •5" ¶" ¶" ¶" ®" ©" ©" ©	" ™" ´" ´" ´+" ´â" ≠" Ø" Ø" ∞" ∞," ±" ≥" µ" ∑" ∑" ∑" ∏" ∏" π" ∫" ª" ª" ª" Ω" Ω" Ωf" æ" ø" ¡" ¬Z" √=" ƒ" ≈" ∆" ∆" ∆ª"  " À
+" Õ" Œ" Œ" Œ=" Œb" œ" œ" —" “" “" ”" ‘" ‘
+" ‘&" ÷" ◊" ◊" ÿ" ŸF" ⁄" €" €" ‹" ﬁ" ﬁ"" ﬂ" ‡ " ·" ·" ‚" „" ‰" Ê" Ê" Ë" Ë" Ë" ËH" È" È" È" Í" Î" Ï" Ï" Ïs" Ì" Ì" Ó" Ó" Ó" Ô" Ô" " " " Ò" Ò" Ú" Û" Û" Û" Ù" Ù" Ù" Ù
+" ı" ˆ" ˆˆ" ˜" ˘" ˘" ˙" ˚" ¸" ¸" ˝" ˇ" ˇI hÀ5@+f°"3	ü %≤@ >(:
+E 	
+@ Õb4ﬁ/Wò")	˛≤&äEE"iF% 'uG&+":)P6	!%S ƒT	√|â"<	üÊ; %2Å[ ;√+	
+,'ã)'L ærŸ“O"5	¯∏3™;#èC4 }ñ-8(2.†Nf6b1Ç   k Å»7ú•o"S	àü¢ p0<4-h'>B B∫Ë å 22,-Ç;(1 ‘è‡#mt"	Ã ü 	% 2N&S Sª)º'?"=	∞9‘“2O≥+!+!Hc0OvüPc2+07T{.-I u UÚ€™Ó"]	üÏ≤†ÔÃπ 
+*B  Ã?"f
+	G(y]
+	ßO]wóA9 (=
+ù,çLüØ Æ[éÒa"ó	Ñ¸í   Q#" @		VQ 'ó!i!		[##◊€K+´''·ﬂ		ï◊!W9%[K!# %%:U
+
+'#%	'%#-!â_7!=5ﬁ≠düY NÏ0G6ñu"C	⁄à"Úgw
+5-k5I#+-	# 	 
+$
+.*› ÛÑ,¬*iH"≈	∞Œ“ ,H	HD  	H¨&(l–º ¥*<:Ãª"$>
+.–ä
+
+
+,$" f36#0^((>
+
+ *$
+.*,(ba 
+Œ®**".j		!/7=A		? ]´[K›")	‹⁄ÇGÔ+È
+U
+?	%$R   @ `@+Ï0C~"+	∂‘%í
+'0c+%  &$	6#E-a dG6ç3wl"L	hºöT|8|	6bn&.0Z>@.@&H*2n$ 	!	
+*+ ˘ç3b4ÍA"	÷†&:!?#7 Q åœ1ráõ"9	¨í2 !#$ 
+$q È√Ø2«ï"X	3˙4¬
+*/~ï3êDD*# 
+	,	31+	G'		#$"	G ŒØ2œ1Ü:"/	¢å2¢!#$
+u ∆¶ù="]	¢ñA2			8(	¸ í
+!55:s*K ÿ/9_	
+
+		
+74 Ωù˙$VÄ"	ÇÆ;ZO" 
+i q∏.Á(êÇ"Q	Ê@öv?$$/"é∑ÿá$XK $4!! oLY=9?+!sa DóZLï"K	Ë¢&í
+7\)6"A$/&yRIR!+%*  &),"JQ&47 Bîóı9" 	Ëú%jB	
+^ ≠Zï-∫p"G	º§(ÇP;B#!*5&&j  D<Z 4  6OV!"UP* íÁ(©∂E"	ÿº92c11G8 Ôüﬂ≈M" 	î(æj	"F\h`XG´ –≥ü§Ì"ë	˛1¸í:!DC‹@)' 7	3!#
+ %-K?k?U=;)k#Y+H;	 C1	 #	#'#%%57;/yù3m c √ RˆNºPxê.*2í ˙’˚PÊ"z	†5Ü∫
+?9+õ§44 
+ab/+39/;%	 	1/W#)&%e49+!Øs9=+!Ìt2<éJ ‚uk¨à"3	Ë5¬≤	 (V 
+, *
+(
+	§ sº'≥±_"å	Ù>ä!R-.S|/81,Odu†/P3LP ?:."	G!,)BJ02X60: †b#$*$53!79
+±S¢IJ,T- ”kª)¢8"	Í8íB2
+
+	f Z¬*…∞ß"N	ò3ÃÇ•â33¶´."<. 	rù
+]5#f  ^-\7∆Sò7&'"$#!"D c…’eû"-	˛=êäá6ΩR[8c0◊   ^ $6^	kñ. „ï-sYj"	Ù¯&J:6PZBBf:c ›sß∑Î"K	Œ$¥'í`d.6$ $$$	"
+	 	
+  +?(uQ R£ ì"·Ë"9	ê-–# '-')ud'>]*qHd]j4B 1 ˜ßI€}"	≤(ÿ%R R1^)(=vcù ®Ipy‹"Ü	˙+‰"“
+'(ﬂΩ[ì ]!)&o89+!	√!	%+!Àº9;≥)ªÈ_ ?	qi!		[#%#õ˚( ;7  Y v¡ %¯Å"A	‘=ä-Í+	 7!S 
+!+7		 +;M]Mc	"c ˆÃ‰<@"L	ˆ-§4ä.$,!`o1>W-"kô4®îR24>2J8bB@<
+\H~ >ì"Ã{Ö"g	¯&Ü)Ú
+G,"ÿä"4:DF6f:6 V&2r:ä,.	(3ö!l.=X#:Yh&7,-	| F‰¡äö"d	¶8Æ3ÍD	ä*&&:,	p'ÑK$*+R+D.-!  Å -!!h ◊nÿ
+¿X"Q	ú;æ=™1a-3;&!  $( 
+: !h'	1+/
+)	 #71"%)
+Vj* zÂ∏.x^"	ê†A	 
+	 ', ≤\¶ãë"	 †A:7'
+
+
+*	, ;÷ —&†É"	Œ"ƒ@: 
+$Z g≤ôQπ"C	†A§6ÍQf5:)D'T9D32£∆3NQn):B(
+J"!./.
+#
+" çÿ
+J!⁄¥"
+	Æ6Ä@l45 Ù %µøO"	∆;ÿ'R`
+N>"J48<,@Ç¯6ÑY
