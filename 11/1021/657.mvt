@@ -1,0 +1,247 @@
+“\x
+stops(€ id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddresspostcodearrival_timesdeparture_timesroute_start	route_end
+route_daystyperoute_frequenciesroute_schedule	timetable	longitudelatitude"
+21"
+241"
+246"
+252"
+253"
+Monday"
+Public"
+Skerne"	
+#007569"	
+Tuesday"
+
+10:00:00"
+
+10:20:00"
+
+13:00:00"
+
+13:50:00"
+
+14:20:00"
+
+14:35:00"
+
+14:50:00"
+
+15:00:00"
+
+15:15:00"
+
+15:20:00"
+
+15:35:00"
+
+15:45:00"
+
+16:05:00"
+
+17:00:00"
+
+Kirkburn"
+
+Thursday"
+
+Wansford"
+
+YO25 4LJ"
+
+YO25 5JF"
+
+YO25 5PP"
+
+YO25 5XH"
+
+YO25 6FQ"
+
+YO25 8NX"
+
+YO25 9DU"
+
+YO25 9HR"
+
+YO25 9PD"
+	Driffield"
+	E06000011"
+	Nafferton"
+Week 1 Monday"
+Week 2 Monday"
+Week 3 Tuesday"
+Week 3 Thursday"
+Hutton Cranswick"
+Little Driffield"
+Driffield Kirby House"
+FREQ=WEEKLY;INTERVAL=4"
+FREQ=WEEKLY;INTERVAL=5"
+Driffield Taylors Field"
+2026-01-05T00:00:00.000Z"
+2026-01-12T00:00:00.000Z"
+2026-01-20T00:00:00.000Z"
+2026-01-22T00:00:00.000Z"
+2027-12-06T00:00:00.000Z"
+2028-01-10T00:00:00.000Z"
+2028-01-18T00:00:00.000Z"
+2028-01-20T00:00:00.000Z"
+East Riding of Yorkshire"
+East Riding Mobile Library"
+Driffield Easterfield Court";
+9Kirkburn Mobile Library, Phone Box, Main Street, Kirkburn"=
+;Skerne Mobile Library, Hawthorne Lodge, Main Street, Skerne"D
+BWansford Mobile Library, Nafferton Road / Driffield Road, Wansford"G
+ENafferton Mobile Library, Westgate, near All Saints Church, Nafferton"N
+LHutton Cranswick Mobile Library, Primary School, The Green, Hutton Cranswick"O
+MLittle Driffield Mobile Library, York Road near Church Lane, Little Driffield"P
+NDriffield Kirby House Mobile Library, Kirby House, Bridlington Road, Driffield"S
+QDriffield Taylors Field Mobile Library, Taylors Field, Kings Mill Road, Driffield"S
+Qhttps://www.eastridinglibraries.co.uk/find-a-library/?entry=skerne_mobile_library"U
+Shttps://www.eastridinglibraries.co.uk/find-a-library/?entry=kirkburn_mobile_library"U
+Shttps://www.eastridinglibraries.co.uk/find-a-library/?entry=wansford_mobile_library"V
+Thttps://www.eastridinglibraries.co.uk/find-a-library/?entry=nafferton_mobile_library"Y
+WDriffield Easterfield Court Mobile Library, Easterfield Court, Wansford Road, Driffield"]
+[https://www.eastridinglibraries.co.uk/find-a-library/?entry=hutton_cranswick_mobile_library"]
+[https://www.eastridinglibraries.co.uk/find-a-library/?entry=little_driffield_mobile_library"b
+`https://www.eastridinglibraries.co.uk/find-a-library/?entry=driffield_kirby_house_mobile_library"d
+bhttps://www.eastridinglibraries.co.uk/find-a-library/?entry=driffield_taylors_field_mobile_library"h
+fhttps://www.eastridinglibraries.co.uk/find-a-library/?entry=driffield_easterfield_court_mobile_library"³
+°Thu Dec 24 2026 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Jan 21 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Feb 18 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Mar 18 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Apr 15 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu May 13 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Jun 10 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Jul 08 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Aug 05 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Sep 02 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Sep 30 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Oct 28 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Nov 25 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Dec 23 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Thu Jan 20 2028 10:00:00 GMT+0000 (Coordinated Universal Time)"³
+°Thu Dec 24 2026 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Jan 21 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Feb 18 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Mar 18 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Apr 15 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu May 13 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Jun 10 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Jul 08 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Aug 05 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Sep 02 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Sep 30 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Oct 28 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Nov 25 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Dec 23 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Thu Jan 20 2028 14:20:00 GMT+0000 (Coordinated Universal Time)"³
+°Thu Dec 24 2026 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Jan 21 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Feb 18 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Mar 18 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Apr 15 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu May 13 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Jun 10 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Jul 08 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Aug 05 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Sep 02 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Sep 30 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Oct 28 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Nov 25 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Dec 23 2027 14:50:00 GMT+0000 (Coordinated Universal Time),Thu Jan 20 2028 14:50:00 GMT+0000 (Coordinated Universal Time)"³
+°Tue Dec 22 2026 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Feb 16 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Apr 13 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue May 11 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Sep 28 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Oct 26 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Dec 21 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Jan 18 2028 13:50:00 GMT+0000 (Coordinated Universal Time)"³
+°Tue Dec 22 2026 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Feb 16 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Apr 13 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue May 11 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Sep 28 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Oct 26 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Dec 21 2027 14:35:00 GMT+0000 (Coordinated Universal Time),Tue Jan 18 2028 14:35:00 GMT+0000 (Coordinated Universal Time)"³
+°Tue Dec 22 2026 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Feb 16 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Apr 13 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue May 11 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Sep 28 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Oct 26 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Dec 21 2027 15:20:00 GMT+0000 (Coordinated Universal Time),Tue Jan 18 2028 15:20:00 GMT+0000 (Coordinated Universal Time)"³
+°Tue Dec 22 2026 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 16 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 13 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue May 11 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Sep 28 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Oct 26 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Dec 21 2027 15:45:00 GMT+0000 (Coordinated Universal Time),Tue Jan 18 2028 15:45:00 GMT+0000 (Coordinated Universal Time)"µ
+²Mon Jan 04 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Feb 01 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Mar 01 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Mar 29 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Apr 26 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon May 24 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Jun 21 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Jul 19 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Aug 16 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Sep 13 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Oct 11 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Nov 08 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Mon Dec 06 2027 13:00:00 GMT+0000 (Coordinated Universal Time)"·
+´Mon Dec 28 2026 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Feb 01 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Mar 08 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Apr 12 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon May 17 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Jun 21 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Jul 26 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Aug 30 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Oct 04 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Nov 08 2027 10:00:00 GMT+0000 (Coordinated Universal Time),Mon Dec 13 2027 10:00:00 GMT+0000 (Coordinated Universal Time)"	#øßJvlÜ¿"	&ª·¶şJ@"	5æèK@"	>èÙ¬ú K@"	kñ) Æ3à¿"	‡Ä=–>tİ¿"	˜õb('Ø¿"	Ÿ«­Ø_úJ@"	¬¨Á4Ù¿"	¯ş·’K@"	±Š72üÙ¿"	´<îÎÚÛ¿"	Ô`† K@"	ŞÈ<òÛ¿"	á´àE_AÜ¿"	âuı‚İ K@"	ï v¦ĞıJ@"	ı‡ôÛ×ıJ@" " „" £" ´" Ò" Ó" Ô" í" ó" ø;0 q* :i9%	
+<!
+48.NE[g"	Ô²/;0 r* :i9%	,
+,A48.OJ\Z"	¸Š ;0 o) :i9%	0
+$C37	.QLWc"	¦Œ";0 n* :i9%	-
+$B48.PKd`"	ª&š;0 j' :i9%	&
+&?15.UG_Y"	Œ1È;0 m) :i9%	;
+$H37	.RMbf"	Ä!Ğ ;0 k) :i9%	
+="37	.SDah"	–, /;0 l) :i9%	
+> 37	.TF]X"	Ì6†+;0 p( :i9%	+
++@#
+26/VIe^"	¢‚@‹,x
+trips(€ idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+Octon"
+Anlaby"
+Kilham"
+Skerne"
+Watton"	
+Boynton"	
+Buckton"	
+Rudston"	
+Wetwang"
+
+Barmston"
+
+Kirkburn"
+
+Kirkella"
+	Bugthorpe"
+	Nafferton"
+	Skirlaugh"
+	Tibthorpe"
+Eastrington"
+Seaton Ross"
+Wold Newton"
+North Dalton"
+Thorngumbald"
+Bishop Wilton"
+Burton Fleming"
+Great Hatfield"
+Hutton Cranswick"
+Little Driffield"
+Driffield Kirby House"
+Driffield Taylors Field"
+Bridlington Matson Court"
+Driffield Easterfield Court""
+ Market Weighton All Saints Court"/
+-Market Weighton Scotts Croft All Saints Court" €" ƒ" „" …" …
+" ‡" Šÿ" Œ" 
+" " Ø" ‘
+" ’" ’" •å" •í" –	" ˜" š	" ›"  " ¡" £" ¦" §	" ¨" ª" ª"" ªµ" «" ¬" ¬" ®" ¯C" °" °" ²	" ³	" ´	" µ" µ" ¶" ·	" ¸	" ¹	" º" »	" »»" ¼" ½" ½" ½³" ¿(" Á" ÁŒ" Â" Ã" Ä" Ä" Å	" É" Ê" Ì" Í" Í" ÍO" Ï	" Ï¨" Ñ	" Ò" Ó" Ô" Õ	" Ö	" Ö" ×" ØÅ" Ù	" Ú" Ü" Ü•" à	" á	" á" å" æ»" ç	" é" ë1" í" ï" ó" óÒ" ô" õ" õ	" õì" ø" û" ÿÌ r"P/?"·	´1òò/3)-g# §L8©2ûì
+#İÓJ
+
+!YX7<‹¨MnQ%I/7ç]=	=1E›™Ù§wKE5å¿[Y)/95/ƒ)3 +	')')+#¡xŸ (MA#"ˆ	ŸğÚ ¢w$ ,**((
+,4 „*60*40 HHúÒF6xLÚ¨®¢LX>
+4pL0r  4 DJR&" 
+Ê4	t!	(H v'{
+xI"4	Ÿü8’ ³¢±~¡²¹PMv+D!ğç7	;!4	+ @ h{
+CU,",	˜†0Š/	 E 'QÅeEO¥7…%‘ i}Rc9"ü	Ÿü8’
+ ³¢±~¡²¹PMv+>	®©.qĞ‘¬=Ğ+0n-B'M„…¼i
+
+•››*‘;$SNmŒ§8;Š…G/ËcSMOS
+] G	5!Aw³	C‡i­qqa![IŸAm-!C #GëŸ ìH$ D" .BnJ "\ b rrj®Dˆ
+Lx 0°
+6 H^	TPNT d0ÌH
+%{v}ŒEXMn	%8)‚LB>j|
+Ò–  "
+Fl8N(  	\Dx6 şZ \Øz 3_TX"f	˜ŸÚ ìH$ DB.BnJ "\ b rrj®Dˆ
+x´B"‚
+6 H^	TPNT d0ÌH
+
+%{v7<¿ 0>) ‚="©	Ÿü8² ³¢±~¡²¹PMv+>	®©.qĞ‘¬=Ğ+0n-B'M„…¼i
+
+•››*‘;$SNmŒ§8;Š…G/ËcSMOS
+] G	5!Aw³	C‡i­qqa![IŸAm-!C #GëŸ ìH$ D" .BnJ "\ b rrj®Dˆ
+Lx 0°
+6 H^	TPNT d0ÌH
+%{v}ŒEXMn	%8)‚LB>j|
+Ò–  "
+Fl8N(  	\DZT,Ø şZ \Ğ€D%fX	H]äN$8„&04R–¬V,’ E]"&^"ı	Ÿğ’ ¢w$ ,**((
+,4 „*600:* \ZæÀF6xLÚ¨œšF2>>
+^è804h.
+"NmFW~‹|u% (ÔI¨@"
+ $üëª17”A
+ .h*.
+,.::84$ $ 
+9B:A	 # 1A379-ç dz4.`"Ò	Î9‚š8(
+C¿lg2] ‰¬é¶5D-,gJ	§L8©2ûì
+#İÓJ
+
+%{v7<‹¨Mn	%8<)’€œœ–(
+1 »jƒ†NA(m./Ï,«>Ï’-r­ª
+=u,ON±º}¢¡²Ÿ´¶ byYly"¡	Àì'ª
+Y×›*‘;$SNmFW~‹|u%(ÔI¨@"
+ ä‰x%`#”A	
+ (@/.+6CêµŠ«^h1Àk ^$p}8EÎ³N?2#:!R)8h#r mf!n"]	ˆÌÒ"88*(HNz$kL/H%H#V!8&	
+B
+A%7i,g6_:l#© NkzVW"”	Ÿü8Â ³¢±~¡²¹PMv+>	®©.qĞ‘¬=Ğ+0n-B'M„…¼i
+
+Y×›*‘;$SNmŒ§8;Š…
+!G/ËcSMOS/]]  '	5G„3<7€m‚‡h³x·(705RY8/tSlEf9$"ä©;\‹3&543X=–}P-’•		Ş ª	 ²¢Íæ 
+ìº	BB & & @*–l› q 3uj"†	Ÿü8â ³¢±~¡²¹PMv+>	®©.qĞ‘¬=Ğ+0n-B'M„…¶g	
+•	Ñ{i=A*‘;$S
+NmFW~‹|u%(ÔI¨@"
+ ä‰x%`#”A	
+ (@/.+6CêµŠ«^h1Àk D	­}_?%% AA
+ë¹ 	Îå¡±
+ŸB Lge~1".	”"à"š
+;&:&
+-&*""Š2"&Œ Je6;t"x	ô"ä'²TbÔ
+8".">^>^N`€"zH $ L**.26#$&F7´_	¤+ * ( 2F		X'6¦7:-(/-&H +R><w"4	úü1¢	x€D%fX	H]äN$8„&04R–¬V,z KfGa-"f	¸! ÚYNeP7$bĞK:gL#G>	d,  	\DZT,Ø şZ \Ğ€D%fX	H]äN$8„&04R–¬V,Š $@y*H"v	Ş Aª,!"	>
+%	
+ (1G-3a3/3%+o#M^ã
+GW&eCÏ [Yı+×SYC
+[M7kE'5)	› F_}OZ"†	æàÊ‹¨Mn	%8)‚LB>6fœ–
+ (Fl8N(  	\DZT,Ø şZ \Ğ€D%fX	H]äN$8„&04R–¬V,ÿ 8Qƒ€:"è	 Ašêg$7Q*9"1$M@Í´7Fo~#]¿lg2] ‰¬é¶5D-,gJ	§L8©2ûì
+#İÓJ
+
+%{v7<‹¨Mn	%8<)’€œœ–(
+1 »jƒ†NA(m./Ï,«>Ï’-r­ª
+=u,ON±º}¢¡²Ÿ´Ù D\g|o"Ä	 Aš¢g$7Q*9"1$M@Í´7Fo~#]¿lg2] ‰¬é¶5D-,gJ	§L8©2ûì
+#İÓJ
+
+!YX7<‹¨Mn
+â˜*)&  %J68#fOZM"6 `œ+* )ç [sB	S5"Ò	 AšÒg$7k8Q8' óÔ7Fo~7(	­}_?%% AA
+ë¹ 	Îå¡±
+Ÿ	 ²¢Íæ 
+ìº	BB & & `@®~
+C¿lg2] ‰¬é¶5D-,gJ
+.h*.d:84B2P(( ,	  2B	7p%"‹	â2öò "D$$26zÀ¶04š>L2J^( 8hz">@®4.*.j>8ŠŒ
+&:B$T"4,*(0$40BN Ä
