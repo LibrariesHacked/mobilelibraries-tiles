@@ -1,0 +1,279 @@
+İTx
+stops(€ id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddresspostcodearrival_timesdeparture_timesroute_start	route_end
+route_daystyperoute_frequenciesroute_schedule	timetable	longitudelatitude
+exceptions"
+9"
+65"
+88"
+93"
+95"
+96"
+103"
+113"
+114"
+736"
+739"
+744"
+746"
+Carmel"
+Monday"
+Public"
+Tumble"	
+#009640"	
+#265571"	
+Blaenau"	
+Cwmgors"	
+Drefach"	
+Private"	
+Route 1"	
+SA1 8QJ"	
+Tuesday"	
+Tycroes"
+
+09:30:00"
+
+10:00:00"
+
+10:25:00"
+
+10:30:00"
+
+10:45:00"
+
+11:00:00"
+
+11:15:00"
+
+11:35:00"
+
+11:45:00"
+
+11:55:00"
+
+12:00:00"
+
+12:15:00"
+
+12:30:00"
+
+13:00:00"
+
+13:15:00"
+
+13:30:00"
+
+13:50:00"
+
+14:00:00"
+
+14:05:00"
+
+14:10:00"
+
+14:30:00"
+
+14:40:00"
+
+14:45:00"
+
+15:00:00"
+
+15:05:00"
+
+16:00:00"
+
+16:15:00"
+
+Rhydyfro"
+
+SA14 6SP"
+
+SA14 7FA"
+
+SA18 1BT"
+
+SA18 1HG"
+
+SA18 1RB"
+
+SA18 3BX"
+
+SA18 3HJ"
+
+SA18 3QF"
+
+SA32 8NU"
+
+Thursday"
+	Brynamman"
+	Llandybie"
+	Penygroes"
+	W06000010"
+	W06000012"
+	Wednesday"
+
+2027-03-29"
+
+Crosshands"
+
+Llanddarog"
+
+Porthyrhyd"
+Heol Ffranc"
+School Road"
+Llanddarog -"
+Llys Nantfer"
+Abernant Road"
+Week 1 Monday"
+Week 3 Monday"
+Carmarthenshire"
+Crymlyn Burrows"
+Gwaun Cae Gurwen"
+Week 1 Wednesday"
+Week 2 Wednesday"
+09:30:00,12:30:00"
+13:00:00,16:15:00"
+Neath Port Talbot"
+Saturday,Thursday"
+Baldwin's Crescent"
+Skewen/Neath Abbey"
+Penygroes pavillion"
+Route 2: Crosshands"
+Carmel hall, bus stop"
+FREQ=WEEKLY;INTERVAL=3"
+Memorial hall car park"
+Pant Y Boblen car park"
+Tairgwaith Post Office"
+By Park opposite school"
+2026-11-11T00:00:00.000Z"
+2026-11-16T00:00:00.000Z"
+2026-11-23T00:00:00.000Z"
+2026-11-25T00:00:00.000Z"
+2026-12-07T00:00:00.000Z"
+2026-12-14T00:00:00.000Z"
+2026-12-16T00:00:00.000Z"
+2026-12-23T00:00:00.000Z"
+2026-12-29T00:00:00.000Z"
+2026-12-31T00:00:00.000Z"
+2027-01-04T00:00:00.000Z"
+2027-01-07T00:00:00.000Z"
+2027-03-23T00:00:00.000Z"
+2027-03-25T00:00:00.000Z"
+2027-04-01T00:00:00.000Z"
+2027-04-19T00:00:00.000Z"
+Route : Tumble - Drefach"
+Prince of Wales, bus stop"
+Route 1: Tumble - Drefach"
+Maes Yr Eithin, Retail Park"
+Car Park opposite Tumble Hall"
+Route 2: Crosshands - Blaenau" 
+Carmarthenshire Mobile Library" 
+Jersey Marine Community Centre""
+ Neath Port Talbot Mobile Library"'
+%Route : Tumble - Drefach - Porthyrhyd"*
+(Route 2: Tycroes - Drefach - Llanarthney"+
+)Abernant Road, Cwmgors, Neath Port Talbot"+
+)Bryn Glas Estate car park (near the park)"+
+)Llanddarog -, Llanddarog, Carmarthenshire"+
+)School Road, Brynamman, Neath Port Talbot",
+*Crymlyn Primary School (school visit only)"-
++Rhydyfro Primary School (school visit only)"0
+.Carmel hall, bus stop, Carmel, Carmarthenshire"1
+/Penygroes pavillion, Penygroes, Carmarthenshire"2
+0Pant Y Boblen car park, Tycroes, Carmarthenshire"3
+1By Park opposite school, Blaenau, Carmarthenshire"3
+1Llys Nantfer, Gwaun Cae Gurwen, Neath Port Talbot"4
+2Heol Ffranc, Skewen/Neath Abbey, Neath Port Talbot"4
+2Memorial hall car park, Llandybie, Carmarthenshire"8
+6Baldwin's Crescent, Crymlyn Burrows, Neath Port Talbot"8
+6Car Park opposite Tumble Hall, Tumble, Carmarthenshire"8
+6Prince of Wales, bus stop, Porthyrhyd, Carmarthenshire":
+8Maes Yr Eithin, Retail Park, Crosshands, Carmarthenshire"=
+;Tairgwaith Post Office, Gwaun Cae Gurwen, Neath Port Talbot"D
+BJersey Marine Community Centre, Crymlyn Burrows, Neath Port Talbot"E
+CBryn Glas Estate car park (near the park), Drefach, Carmarthenshire"J
+HRhydyfro Primary School (school visit only), Rhydyfro, Neath Port Talbot"P
+NCrymlyn Primary School (school visit only), Crymlyn Burrows, Neath Port Talbot"`
+^https://www.npt.gov.uk/libraries/library-delivery-service/mobile-library-service/week-1-route/"`
+^https://www.npt.gov.uk/libraries/library-delivery-service/mobile-library-service/week-2-route/"`
+^https://www.npt.gov.uk/libraries/library-delivery-service/mobile-library-service/week-3-route/"d
+bhttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/carmel/"d
+bhttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/tumble/"e
+chttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/blaenau/"e
+chttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/drefach/"e
+chttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/tycroes/"g
+ehttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/llandybie/"g
+ehttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/penygroes/"h
+fhttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/crosshands/"h
+fhttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/llanddarog/"h
+fhttps://www.carmarthenshire.gov.wales/council-services/libraries-archives/mobile-libraries/porthyrhyd/"½
+ºMon Jan 04 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Mon Jan 25 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Mon Feb 15 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Mon Mar 08 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Mon Apr 19 2027 13:15:00 GMT+0000 (Coordinated Universal Time)"½
+ºMon Jan 04 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Mon Jan 25 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Mon Feb 15 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Mon Mar 08 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Mon Apr 19 2027 15:00:00 GMT+0000 (Coordinated Universal Time)"½
+ºThu Dec 31 2026 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Jan 21 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Feb 11 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 04 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 25 2027 09:30:00 GMT+0000 (Coordinated Universal Time)"½
+ºThu Jan 07 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Jan 28 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Feb 18 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 11 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Apr 01 2027 09:30:00 GMT+0000 (Coordinated Universal Time)"½
+ºTue Dec 29 2026 09:30:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Tue Feb 09 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Tue Mar 23 2027 09:30:00 GMT+0000 (Coordinated Universal Time)"½
+ºTue Dec 29 2026 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 09 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 23 2027 10:45:00 GMT+0000 (Coordinated Universal Time)"½
+ºTue Dec 29 2026 13:00:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Tue Feb 09 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 13:00:00 GMT+0000 (Coordinated Universal Time),Tue Mar 23 2027 13:00:00 GMT+0000 (Coordinated Universal Time)"½
+ºTue Dec 29 2026 15:00:00 GMT+0000 (Coordinated Universal Time),Tue Jan 19 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Tue Feb 09 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 15:00:00 GMT+0000 (Coordinated Universal Time),Tue Mar 23 2027 15:00:00 GMT+0000 (Coordinated Universal Time)"ø
+õThu Dec 31 2026 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Dec 31 2026 12:30:00 GMT+0000 (Coordinated Universal Time),Thu Jan 21 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Jan 21 2027 12:30:00 GMT+0000 (Coordinated Universal Time),Thu Feb 11 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Feb 11 2027 12:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 04 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 04 2027 12:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 25 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Thu Mar 25 2027 12:30:00 GMT+0000 (Coordinated Universal Time)"ü
+ùMon Jan 04 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Mon Jan 25 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Mon Feb 15 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Mon Mar 08 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Mon Mar 29 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Mon Apr 19 2027 10:45:00 GMT+0000 (Coordinated Universal Time)"ü
+ùMon Jan 04 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Mon Jan 25 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Mon Feb 15 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Mon Mar 08 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Mon Mar 29 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Mon Apr 19 2027 12:00:00 GMT+0000 (Coordinated Universal Time)"	Á=~ïÀ"	•C‹ŒÀ"	^ô¤YÀ"	{7À"	.9î”À"	 )"Ã*êI@"	$0ğÜÓI@"	0/À>:éI@"	Kê46À"	M„O¯tÀ"	VñFæ‘ãI@"	[%XÎüÀ"	`YiR
+À"	aq8ó«åI@"	bod™À"	iãˆµøèI@"	nnLOXŞI@"	q=
+×£äI@"	sFZ*ïÀ"	s¢]…”ÏI@"	tÒûÆ×æI@"	•C‹lÀ"	ŒJê4åI@"	X‹OèI@"	’ËH¿éI@"	hW!åãI@"	¼‘yäÀ"	Ãdª`TæI@"	ÉYØÓçI@"	Ü×sF´À"	öEB[ÎåÀ"	øÂdª`À" @" E" ¤" ¥" ª" «" «" ®" º" ¼" ½" ¾" È" É" Ë" Ì" Í" Î" Ö" ×" ÜB7 ×~ {ÎRD	M
+I‚?24mq`ª¡ËÆ"	äì@5 ßu {ÎRD	v
+J(1mq`©¢¼µ"	Î„A6 Ğw {ÎRD	
+“&mq`¨œ¯É"	ìÚ
+@5 Ów {ÎRD	y
+mq`§š·¿"	ŠÊD9 Ø^ {ÎRD	x
+H7'nrG`¥ °»"	òœB7 Ø^ {ÎRD	x
+H7WXnrZ`« °»"	òœB7 Ò {ÎRD	_
+†8%(ot@`­™±³"	„ğ@5 İ {ÎRD	]
+C‡#ot@`¬Ÿ¶Â"	šÂ	D9 Ù {ÎRD	a
+BŒ=25otG`¤Ã½"	À&ĞD9 Ñz {ÎRD	d
+‰<)1otG`£›ºÊ"	˜#„	B7 Û {ÎRD	b
+ˆ>ps@`¦Í¸"	š$†?4 ŞV}ÏYE	N
+TŠ:./elF`—²Ä"	¤=¤?4 âV}ÏYE	c
+T‘:,-elF`—²Ä"	¤=¤?4 ÔV}ÏYE	O
+€;*+elF`—ÈÇ"	†>¦?4 Õ
+U}ÏYE	[
+ShkF`–¹Á"	î>ö>@5 ÖQ}ÏYE	„
+S•!fi`˜¹Á"	î>ö>?4 Ü
+U}ÏYE	|
+S’ hkF`–¹Á"	î>ö>?4 áV}ÏYE	L
+Aƒ903elF`—®Å"	†@ì>3 à	P}ÏYE	…
+6”%gj`–À¾"	Š@†=2 Ú
+U}ÏYE	K
+\‹"$hkF`–Ì´"	ô@Œ5Áx
+trips(€ idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+
+Brookfield"
+Gwilym Road"
+Heol Ffranc"
+School Road"
+Llys Nantfer"
+Abernant Road"
+Primrose Lane"
+Bay View Gardens"
+Tairgwaith Post Office"
+Car Park opposite Tumble Hall" 
+Jersey Marine Community Centre""
+ Former Ynysmaerdy Primary School"+
+)Bryn Glas Estate car park (near the park)",
+*Alltwen Primary School (school visit only)",
+*Crymlyn Primary School (school visit only)"-
++Rhydyfro Primary School (school visit only)"0
+.Blaendulais Primary School (school visit only)" ‹" –" " ¤" ¤" «" «" ¬" ¬" ¬" ¯" ¯" °" ²" µ" ¶" º" ¼" ½" ¾
+" ¿" À" Á4" Â" Ã" Ä" Å" Ç" È" Ë" Í" Í" Ï" Ğ" Õ" Ö" ×" ×¶" Ø" Ü" ŞT" ã" åÜ" ï" ú" ş" ÿG ?	<"3	ŒÆ²9		)M9}c' 1	5' 			5#/'J &051:"6	¤=¤º)=	gAT›03
+#3"((%
+/
+% 
+) 8$"	†>¦:;S%!“!5} ",(;/"i	 Aª&ú)<G@-:Õ’'
+	y>/A
+9m6="1 '&?\&<8Ò@$.$&(&4*F*0 \6$ &2,L"$&
+X 4 +4 " 	@€j$(
+$(T
+
+*& # !6)"	î>ö>"2^ 'o *39"[	 A¾ Â%)		S'	#'-!%)	++	/+9{/Ï¯Û1-)
+ "" ->"	 Aš5"A   #- 27"	ô@Œ5" # %.
+'="	î>ö>"2^ '

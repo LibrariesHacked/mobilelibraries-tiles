@@ -1,0 +1,813 @@
+”°x
+stops(€ id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddressarrival_timesdeparture_timesroute_start	route_end
+route_daystyperoute_frequencies	timetable	longitudelatitudepostcode
+exceptionsroute_schedule"
+30"
+32"
+79"
+359"
+360"
+361"
+362"
+364"
+367"
+368"
+369"
+374"
+379"
+381"
+384"
+971"
+980"
+Clunes"
+Corran"
+Laggan"
+Monday"
+Nostie"
+Public"
+Quarry"
+Reraig"
+School"	
+#4B5363"	
+#695599"	
+374,381"	
+Beolary"	
+Bunoich"	
+Conchra"	
+Corpach"	
+Glencoe"	
+Private"	
+Rannoch"	
+Ratagan"	
+Station"	
+Tuesday"
+
+09:00:00"
+
+09:15:00"
+
+09:25:00"
+
+09:30:00"
+
+09:40:00"
+
+09:45:00"
+
+09:50:00"
+
+09:55:00"
+
+10:00:00"
+
+10:05:00"
+
+10:10:00"
+
+10:15:00"
+
+10:20:00"
+
+10:25:00"
+
+10:30:00"
+
+10:40:00"
+
+10:45:00"
+
+10:50:00"
+
+10:55:00"
+
+11:00:00"
+
+11:05:00"
+
+11:10:00"
+
+11:15:00"
+
+11:20:00"
+
+11:25:00"
+
+11:30:00"
+
+11:35:00"
+
+11:40:00"
+
+11:45:00"
+
+11:50:00"
+
+11:55:00"
+
+12:00:00"
+
+12:05:00"
+
+12:10:00"
+
+12:15:00"
+
+12:20:00"
+
+12:30:00"
+
+12:35:00"
+
+12:40:00"
+
+12:45:00"
+
+12:55:00"
+
+13:00:00"
+
+13:15:00"
+
+13:20:00"
+
+13:30:00"
+
+13:35:00"
+
+13:45:00"
+
+13:50:00"
+
+13:55:00"
+
+14:00:00"
+
+14:15:00"
+
+14:20:00"
+
+14:25:00"
+
+14:30:00"
+
+14:35:00"
+
+14:45:00"
+
+14:50:00"
+
+14:55:00"
+
+15:00:00"
+
+15:05:00"
+
+15:10:00"
+
+15:15:00"
+
+15:20:00"
+
+15:25:00"
+
+15:30:00"
+
+15:35:00"
+
+15:40:00"
+
+15:45:00"
+
+15:50:00"
+
+15:55:00"
+
+16:00:00"
+
+16:05:00"
+
+16:10:00"
+
+16:15:00"
+
+16:20:00"
+
+16:30:00"
+
+16:35:00"
+
+17:00:00"
+
+Blaich 2"
+
+Car Park"
+
+Catlodge"
+
+Highland"
+
+IV40 8DZ"
+
+IV40 8JL"
+
+IV40 8JT"
+
+Lochside"
+
+PH35 4HH"
+
+Thursday"
+	Bunlossit"
+	Carr Brae"
+	Clovullin"
+	Glen Lyon"
+	Loch View"
+	Park Road"
+	S12000017"
+	S12000048"
+	Wednesday"
+
+2026-08-06"
+
+Abbeyfield"
+
+Achnacarry"
+
+Aite Place"
+
+Dalwhinnie"
+
+Duror Hall"
+
+Farm House"
+
+Inverlochy"
+
+Kinlocheil"
+
+Mobile One"
+
+Roy Bridge"
+
+The Square"
+Achaphubuil"
+Albert Road"
+Altour Road"
+Camasluinie"
+Camusnagaul"
+Dornie Shop"
+Letterfearn"
+Post Office"
+The Bracken"
+West Laroch"
+Ballachulish"
+Cluny Square"
+Jenkins Park"
+North Corran"
+North Laggan"
+Shiel Bridge"
+South Laggan"
+Spean Bridge"
+Station Road"
+Arnisdale H/B"
+Bridge of Coe"
+Fort Augustus"
+Treslaig Hall"
+Ardelve Stop 2"
+Ardgour Stores"
+Bridge of Gaur"
+Garry Crescent"
+Kirkton Stop 1"
+Kirkton Stop 2"
+Monday,Tuesday"
+Mulroy Terrace"
+Old Ferry Road"
+Onich Old Town"
+Spean Crescent"
+Upper Inverroy"
+Abertarff Place"
+Ardgour Primary"
+Banavie Primary"
+Forestry Houses"
+Gergask Surgery"
+Glencoe Primary"
+Glenelg Nursery"
+Glenelg Primary"
+Guisach Terrace"
+Little Learners"
+Sallachy Stop 2"
+School, Rannoch"
+West Tirindrish"
+Abhainn Cottages"
+Arnisdale Stop 1"
+Bridge of Balgie"
+Station, Rannoch"
+09:00:00,13:30:00"
+09:00:00,13:45:00"
+09:30:00,13:40:00"
+10:00:00,14:40:00"
+13:45:00,17:00:00"
+14:00:00,17:00:00"
+14:30:00,15:10:00"
+14:45:00,15:40:00"
+Aird Ferry Centre"
+Crafts and Things"
+Fassfern Cottages"
+Inverinate Stop 1"
+Lochduich Primary"
+Perth and Kinross"
+School, Glen Lyon"
+St Brides Primary"
+Ben Alder Cottages"
+Inverlochy Nursery"
+Kilchuimen Primary"
+Walter Cameron Way"
+Week Three Tuesday"
+Week Two Wednesday"
+Auchtertyre College"
+Auchtertyre Nursery"
+Auchtertyre Primary"
+Fort William Mobile"
+Duror Primary School"
+Spean Bridge Primary"
+Dalwhinnie Distillery"
+Great Glen Water Park"
+FREQ=WEEKLY;INTERVAL=3"
+Gairlochy Canal Bridge"
+Salachy housebound x 2"
+Skye & Lochalsh Mobile"
+Dalwhinnie Apiary CafÃ©"
+Glenelg Forestry Houses"
+Tor an Eas (Glenfinnan)"
+2026-01-06T00:00:00.000Z"
+2026-01-08T00:00:00.000Z"
+2026-01-14T00:00:00.000Z"
+2026-01-15T00:00:00.000Z"
+2026-01-20T00:00:00.000Z"
+2026-01-21T00:00:00.000Z"
+2026-01-22T00:00:00.000Z"
+2026-01-26T00:00:00.000Z"
+2026-09-28T00:00:00.000Z"
+2026-09-29T00:00:00.000Z"
+2026-09-30T00:00:00.000Z"
+2026-10-01T00:00:00.000Z"
+2026-11-30T00:00:00.000Z"
+2026-12-07T00:00:00.000Z"
+2026-12-08T00:00:00.000Z"
+2026-12-10T00:00:00.000Z"
+2026-12-16T00:00:00.000Z"
+2026-12-17T00:00:00.000Z"
+2026-12-22T00:00:00.000Z"
+2026-12-23T00:00:00.000Z"
+2026-12-24T00:00:00.000Z"
+2027-01-13T00:00:00.000Z"
+2027-01-19T00:00:00.000Z"
+2027-06-15T00:00:00.000Z"
+2027-06-30T00:00:00.000Z"
+Ardverikie Estate Office"
+Clunes, Clunes, Highland"
+Corran, Corran, Highland"
+Nostie, Nostie, Highland"
+Quarry, Quarry, Highland"
+Reraig, Reraig, Highland"
+Invergarry Primary School"
+Beolary, Beolary, Highland"
+Catlodge, Laggan, Highland"
+Conchra, Conchra, Highland"
+Farm House, Bridge of Gaur"
+Ratagan, Ratagan, Highland"
+Ballachulish Primary School"
+Blaich 2, Blaich 2, Highland"
+Lochside, Lochside, Highland"
+Post Office, Bridge of Balgie" 
+Carr Brae, Carr Brae, Highland" 
+Cluny Square, Laggan, Highland" 
+Park Road, Park Road, Highland"!
+Bunlossit, Roy Bridge, Highland"!
+Inverinate Stop 2 (Home School)""
+ Abbeyfield, Abbeyfield, Highland""
+ Achnacarry, Achnacarry, Highland""
+ Aite Place, Aite Place, Highland""
+ Bridge of Coe, Glencoe, Highland""
+ Bunoich, Fort Augustus, Highland""
+ Duror Hall, Duror Hall, Highland""
+ The Square, The Square, Highland"#
+!Car Park, Fort Augustus, Highland"#
+!Gergask Surgery, Laggan, Highland"$
+"Achaphubuil, Achaphubuil, Highland"$
+"Albert Road, Albert Road, Highland"$
+"Altour Road, Altour Road, Highland"$
+"Camasluinie, Camasluinie, Highland"$
+"Camusnagaul, Camusnagaul, Highland"$
+"Dornie Shop, Dornie Shop, Highland"$
+"Guisach Terrace, Corpach, Highland"$
+"Letterfearn, Letterfearn, Highland"$
+"Post Office, Post Office, Highland"$
+"The Bracken, The Bracken, Highland"$
+"The Square, Ballachulish, Highland"$
+"West Laroch, West Laroch, Highland"%
+#Ardgour Stores, Clovullin, Highland"&
+$Crafts and Things, Glencoe, Highland"&
+$Mulroy Terrace, Roy Bridge, Highland"&
+$North Corran, North Corran, Highland"&
+$North Laggan, North Laggan, Highland"&
+$Shiel Bridge, Shiel Bridge, Highland"&
+$South Laggan, South Laggan, Highland"&
+$Spean Bridge, Spean Bridge, Highland"'
+%Jenkins Park, Fort Augustus, Highland"'
+%Little Learners, Inverlochy, Highland"'
+%Station Road, Fort Augustus, Highland"'
+%Walter Cameron Way, Corpach, Highland"(
+&Arnisdale H/B, Arnisdale H/B, Highland"(
+&Old Ferry Road, Ballachulish, Highland"(
+&Treslaig Hall, Treslaig Hall, Highland")
+'Fassfern Cottages, Kinlocheil, Highland"*
+(Abertarff Place, Fort Augustus, Highland"*
+(Ardelve Stop 2, Ardelve Stop 2, Highland"*
+(Ben Alder Cottages, Dalwhinnie, Highland"*
+(Garry Crescent, Garry Crescent, Highland"*
+(Kirkton Stop 1, Kirkton Stop 1, Highland"*
+(Kirkton Stop 2, Kirkton Stop 2, Highland"*
+(Onich Old Town, Onich Old Town, Highland"*
+(Spean Crescent, Spean Crescent, Highland"*
+(Upper Inverroy, Upper Inverroy, Highland",
+*Ardgour Primary, Ardgour Primary, Highland",
+*Banavie Primary, Banavie Primary, Highland",
+*Forestry Houses, Forestry Houses, Highland",
+*Glencoe Primary, Glencoe Primary, Highland",
+*Glenelg Nursery, Glenelg Nursery, Highland",
+*Glenelg Primary, Glenelg Primary, Highland",
+*Sallachy Stop 2, Sallachy Stop 2, Highland",
+*West Tirindrish, West Tirindrish, Highland"-
++2026-02-16,2026-07-13,2026-08-03,2026-09-14".
+,Abhainn Cottages, Abhainn Cottages, Highland".
+,Arnisdale Stop 1, Arnisdale Stop 1, Highland"/
+-Fort William Mobile - Route 10: Fort Augustus"0
+.Aird Ferry Centre, Aird Ferry Centre, Highland"0
+.Inverinate Stop 1, Inverinate Stop 1, Highland"0
+.Lochduich Primary, Lochduich Primary, Highland"0
+.St Brides Primary, St Brides Primary, Highland"2
+0Inverlochy Nursery, Inverlochy Nursery, Highland"2
+0Kilchuimen Primary, Kilchuimen Primary, Highland"4
+2Auchtertyre College, Auchtertyre College, Highland"4
+2Auchtertyre Nursery, Auchtertyre Nursery, Highland"4
+2Auchtertyre Primary, Auchtertyre Primary, Highland"5
+3Fort William Mobile - Route 11: Clovullin - Corpach"6
+4Duror Primary School, Duror Primary School, Highland"6
+4Skye & Lochalsh Mobile - Mondays: Carr Brae, Ardelve"6
+4Spean Bridge Primary, Spean Bridge Primary, Highland"6
+4https://www.culturepk.org.uk/library/mobile-library/"8
+6Dalwhinnie Distillery, Dalwhinnie Distillery, Highland"8
+6Great Glen Water Park, Great Glen Water Park, Highland":
+8Gairlochy Canal Bridge, Gairlochy Canal Bridge, Highland":
+8Salachy housebound x 2, Salachy housebound x 2, Highland";
+9Skye & Lochalsh Mobile - Thursdays: Glenelg and Arnisdale"<
+:Dalwhinnie Apiary CafÃ©, Dalwhinnie Apiary CafÃ©, Highland"<
+:Glenelg Forestry Houses, Glenelg Forestry Houses, Highland"<
+:Tor an Eas (Glenfinnan), Tor an Eas (Glenfinnan), Highland">
+<Ardverikie Estate Office, Ardverikie Estate Office, Highland">
+<Fort William Mobile - Route 8: Glenfinnan, Morar and Arisaig">
+<Skye & Lochalsh Mobile - Tuesdays: Kyle, Baicaul and Kirkton"@
+>Fort William Mobile - Route 4: Onich, Glencoe and Ballachulish"@
+>Invergarry Primary School, Invergarry Primary School, Highland"A
+?Skye & Lochalsh Mobile - Wednesdays: Inverinate and Letterfearn"B
+@Fort William Mobile - Route 2: Laggan, Dalwhinnie and Roy Bridge"B
+@Fort William Mobile - Route 7: Duror, Kentallen and Ballachulish"D
+BBallachulish Primary School, Ballachulish Primary School, Highland"I
+GFort William Mobile - Route 1: Spean Bridge and Banavie Primary schools"L
+JFort William Mobile - Route 9: Invergarry, Laggan, Clunes and Spean Bridge"L
+JInverinate Stop 2 (Home School), Inverinate Stop 2 (Home School), Highland"s
+qSkye & Lochalsh Mobile - Mondays: Carr Brae, Ardelve,Skye & Lochalsh Mobile - Tuesdays: Kyle, Baicaul and Kirkton"
+}https://www.highlifehighland.com/libraries/mobile-libraries/fort-william-mobile-library/fort-william-mobile-library-timetable"Š
+‡https://www.highlifehighland.com/libraries/mobile-libraries/skye-and-lochalsh-mobile-library/skye-and-lochalsh-mobile-library-timetable"¹
+¶Wed Jan 13 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Feb 03 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Feb 24 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Mar 17 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Apr 07 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Apr 28 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed May 19 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Jun 09 2027 10:25:00 GMT+0000 (Coordinated Universal Time),Wed Jun 30 2027 10:25:00 GMT+0000 (Coordinated Universal Time)"¹
+¶Wed Jan 13 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Feb 03 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Feb 24 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Mar 17 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Apr 07 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Apr 28 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed May 19 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Jun 09 2027 11:10:00 GMT+0000 (Coordinated Universal Time),Wed Jun 30 2027 11:10:00 GMT+0000 (Coordinated Universal Time)"¹
+¶Wed Jan 13 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Feb 03 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Feb 24 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Mar 17 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Apr 07 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Apr 28 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed May 19 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Jun 09 2027 11:40:00 GMT+0000 (Coordinated Universal Time),Wed Jun 30 2027 11:40:00 GMT+0000 (Coordinated Universal Time)"¹
+¶Wed Jan 13 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Feb 03 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Feb 24 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Mar 17 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Apr 07 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Apr 28 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed May 19 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Jun 09 2027 12:05:00 GMT+0000 (Coordinated Universal Time),Wed Jun 30 2027 12:05:00 GMT+0000 (Coordinated Universal Time)"ú
+÷Tue Jan 19 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue Feb 09 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue Mar 23 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue Apr 13 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue May 25 2027 13:30:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 13:30:00 GMT+0000 (Coordinated Universal Time)"ú
+÷Tue Jan 19 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue Feb 09 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue Mar 23 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue Apr 13 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue May 25 2027 14:00:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 14:00:00 GMT+0000 (Coordinated Universal Time)"	 ©MœÜÀ"	/ú
+ÒˆL@"	
+×£p=ÊÀ"	cArL@"	åD»
+‰À"	2ÉÈYxL@"	î v¦À"	~©Ÿ7¥L@"	ãüM(äÀ"	‡3¿šcÀ"	•Ô	h‚À"	²ºÕs’L@"	ÅrK«aÀ"	4ôOpiL@"	ÎüjlL@"	$¹ü‡ô;À"	%•C‹À"	%uš;À"	%¯Î1 {À"	&S£’ºÀ"	'Nîw(nL@"	(
+ô‰<‘L@"	)ËÇºˆL@"	)èö’ÆXL@"	*t^c—¨L@"	,g~5gÀ"	,H3M›L@"	-[ë‹„rL@"	5cÑtvÀ"	6“o¶¹qÀ"	8’L@À"	9¹ß¡(œL@"	9Ñ®BÊÀ"	<÷.9NÀ"	>Ğ
+Y¡L@"	?5^ºIœL@"	?RD†UlL@"	@0GßûÀ"	@Ş«V&¤L@"	E>‘'ÉÀ"	FÓÙÉàtL@"	GZ*oG¸À"	I¢—Q,×À"	Kº ¾EÀ"	KvlâiL@"	N—ÅÄæCÀ"	N—ÅÄæ[L@"	Pª}:WL@"	QkšwœrL@"	R›8¹ßÀ"	S£’:!À"	T ŒgĞ°À"	Tol•\L@"	Uût<f¤L@"	VHùIµwL@"	V¼‘yäƒL@"	W!å'Õ~À"	Xç½VL@"	Y·Ñ ZL@"	YiR
+º]À"	_Ò­£JÀ"	_Ò­£ŠÀ"	`vOVL@"	e¥I)è6À"	eÂ/õó¦À"	g¸ŸRL@"	gÕçj+6À"	i©¼á„L@"	j>"¦$À"	j‡¿&k4À"	j¼t“„À"	k·]h®WL@"	kÔC4º£L@"	lCÅ8oL@"	o*Ral!À"	oê›À"	tA}ËœNÀ"	u€Ô&zL@"	uYLl>rL@"	uv28J¾À"	xœ¢#¹|À"	|í™%ŠÀ"	}Ğ³Yõ‘L@"	~Æ…!yL@"	²)Wx7À"	‚¨û ¤6À"	ƒL2rrL@"	…%P6‘L@"	†!YÀÄÀ"	†æ:´ôÀ"	‡ş	.VÔÀ"	ˆ€C¨R›L@"	‰ÒŞà“À"	Š}"OVL@"	‹à+Ù¡L@"	ÇTÆKL@"	 ø1æ’L@"	‘D/£X¦L@"	–çÁİYûÀ"	˜nƒÀjÀ"	›r…w¹ÈÀ"	¡¾eN—…À"	£éìdp¤L@"	¥t{I£À"	©Ù­À|L@"	ª`TR'€À"	«&ˆºLL@"	¬Å§ À"	®,g’L@"	²×»?ŞÀ"	³A&9›L@"	´<îÎRL@"	¶óıÔx‰À"	¶ø ãL@"	·e¥I‰À"	·´÷€L@"	¹p $XÀ"	»DõÖÀöÀ"	¾Ÿ/İˆL@"	¿+‚ÿ­¤L@"	À[ AñkL@"	Ã»\Äw‚L@"	Ãğ1%À"	Äëú»!À"	Æ3hèŸ@À"	Ç€ìõîL@"	É<÷šL@"	É@¼VL@"	ËÖú"¡­À"	ĞĞ?ÁÅrL@"	Ñ–s)®VL@"	Ö‹¡œhwÀ"	×QÕQWL@"	ØG§®|VL@"	ßØ*ÁRL@"	å
+ïr¿À"	å³<îL@"	éšÉ7ÛÜÀ"	ëVÏIïûÀ"	ë­­lL@"	íØÄëjL@"	íõî÷ªÀ"	ô2Šå–‚L@"	õÛ×s†À"	öÑ©+Ÿ…L@"	ú›Pˆ€WL@"	úÕ ˜CÀ"	ü ¤6q’L@"	üã½jeÀ"	ıÙ‘iL@"	şCúíë`À"	ÿ+j¤L@"	ÿ+j°À"	ÿ	.VÔàÀ" 2" 7" €" …" …/" ˆ" ˆ" ‰" ‰" ‰" Š" Š" Š" Š/" ‹" ‹" ‹/" Œ" " " " " /" ‘" ’" “" ”" •" –" –" š" ›" ›" Ÿ"  " ¢" ¢" £" ¥" §" ¨" ©" ¬" ­" ¯" °" µ" µ" ¶" º" º" »" »" ¼" ½" ¾" ¿" À" Á" Æ" Ç" Ê" Ë" Ì" Ì." Í" Î" Î" Ğ" Ó" Ô" Õ" Ö" Ù" Ù" Û" İ" Ş" ß" à" å" è" é." ê" ë" ë" ì" í" ï" ğ" ñ" ô" õ" õ" õ" ÷" ø" û" ü" ı" şG= ¸÷éšx…	Ğ
+ĞÕÈÌõÿ±æùÆ¦"	ÜB8 ºíéšx…	
+‹PQöÿ&æùÆ¦"	ÜD: ùíéšx…	“
+“¡MOöÿ&æùÆ¦"	ÜD: ¬çéšx…	
+Š{KPø~æùŠş"	à	E: Ğíéšx…	Ş
+ŞÛhköÿ&æù™—"	ÆE: Áíéšx…	¯
+¯Ä`cöÿ&æù™—"	ÆE: Âíéšx…	°
+°Ådgöÿ&æù™—"	ÆH= »÷éšx…	‹
+‹ÉÍõÿ±æùô÷"	ä®E: Ñíéšx…	ß
+ßÜY^öÿ&æùô÷"	ä®F; Òğéšx…	à
+àİ/:÷€‡æùô÷"	ä®C8 ñíéšx…	
+‰moöÿ&æùµ"	„ÆE: Åàéšx…	«
+«Á'tõùæùÊæ"	šÄE: Ààéšx…	™
+™©'tõùæù È"	ş€C8 ¯àéšx…	
+'tõùæùí‡"	”‚F< Ãàéšx…	è
+èæy'tõù"æù‰˜"	 fD: Äàéšx…	Á
+ÁÏ'tõùæù‰˜"	 fF; Îğéšx…	š
+š«SX÷€‡æùë¢"	‚ÈE: şàéšx…	€
+€–'tõùæùõŞ"	ŒC8 Õàéšx…	|
+|”'tõùæùõŞ"	ŒF; ¥ğéšx…	Ó
+ÓÖ>A÷€‡æùÚˆ"	Ğ’F; Óğéšx…	Ô
+Ô×CI÷€‡æùÚˆ"	Ğ’D: æçéšx…	ë
+ëé69ø~æùĞî"	Ê	D: ççéšx…	½
+½Í@Cø~æù’Û"	Â	D: èçéšx…	¾
+¾Î:@ø~æù’Û"	Â	C8 åçéšx…	
+25ø~æùÌŸ"	˜üE: õàéšx…	—
+—§'tõùæùçá"	è	¢F; ¨ğéšx…	š
+šöag÷€‡æù˜ñ"	œ	êD9 ·ğéšx…	$
+$‘Y^÷€‡æùä£"	’òF; Ìğéšx…	£
+£µKN÷€‡æù€š"	¬	Ä	E: Íçéšx…	Å
+ÅÓS\ø~æù’×"	Ø”I> Ëçéšx…	§
+§¼zÎÏø~"æùü•"	èC8 ±çéšx…	
+ˆ_bø~æùÂı"	¤şE: ¶
+õ ášx…	Š
+ŠœTUñÿ&æøËÓ"	°òC8  
+õ ášx…	
+‡VYñÿ&æøªÍ"	¢œE: û	ì ášx…	ì
+ìêloğş~æø§É"	”&E: ÔŞ ášx…	Ò
+¿]^ó~æø¼”"	à„'F; Êò ášx…	â
+âß7>ïı‡æø²Á"	Ìœ9C8 êŞ ášx…	u
+u“UXó~æø™ø"	º¼(E: «Ş ášx…	”
+”¤RTó~æøÜŒ"	ô’)D9 ®Ş ášx…	Û
+ »adó~æø„"	®²(D9 ïŞ ášx…	¿
+ ªegó~æøé‹"	à²(E: öŞ ášx…	˜
+˜¨EGó~æø¸¬"	èè)E: Ş ášx…	ª
+ª¾ADó~æø±"	ÖŒ*E: Ø
+õ ášx…	ç
+çåEIñÿ&æø¥¨"	ĞÔ"E: İ
+õ ášx…	µ
+µÇ^bñÿ&æø³ƒ"	üÀ$H= âô ášx…	¹
+¹ÊSgôúÑæøŒ¤"	œ(H= ­î ášx…	Ù
+ÙÙWYîü~ˆæø–•"	’‚*H= Ïî ášx…	À
+¹SVîü~ˆæø–•"	’‚*E: ÆŞ ášx…	¸
+¸É*/ó~æøú®"	¢ò2E: ÇŞ ášx…	¬
+°')ó~æøú®"	¢ò2E: íŞ ášx…	¡
+¡³07ó~æøŠ´"	 ¸2H= ÷î ášx…	´
+´Æ*-îü~ˆæøˆº"	¦4G< ´î ášx…	Ñ
+!±JKîü~ˆæø¯"	²ş5H= äî ášx…	¼
+¼Ì:Eîü~ˆæøã„"	Úî5F; ¼ò ášx…	•
+•¥nrïı‡æøğ‚"	ª¢6F; Ÿò ášx…	‰
+‰›hmïı‡æøò…"	¬²6F; üò ášx…	„
+„˜egïı‡æø½İ"	¤À6F; ²ò ášx…	
+¯\dïı‡æø½İ"	¤À6F; Şò ášx…	’
+’óS[ïı‡æøÑ¾"	¨Ò6H= òî ášx…	³
+½46îü~ˆæøå¹"	Àœ6H= áî ášx…	×
+×Ø.3îü~ˆæøå¹"	Àœ6H= úî ášx…	“
+®MOîü~ˆæøå¹"	Àœ6F; Éò ášx…	
+ /2ïı‡æøœï"	 â8F; ¤ò ášx…	Ä
+ÄÒ36ïı‡æø€†"	®æ8G< îî ášx…	¨
+!FIîü~ˆæø‰‘"	‚Ş5F; µÔ ášx…	 
+©¸04ò€‡æøØà"	º*†H= ¹Ô ášx…	Ú
+ÚÚÊËò€‡æøÏì"	à*°F; àÔ ášx…	¦
+©º8=ò€‡æø“‹"	ô*ªF; ¡Ô ášx…	·
+©À>Kò€‡æø‡Ò"	Ú*ÔE: ôÔ ášx…	
+©Ÿ56ò€‡æø©“"	‚+¬E: ıÔ ášx…	v
+©¢_jò€‡æø©“"	‚+¬E: Ü
+õ ášx…	®
+®Ã,3ñÿ&æøÅö"	À%ÎE: £
+õ ášx…	Œ
+Œï(+ñÿ&æøÅö"	À%ÎG< ø
+õ ášx…	œ
+œ­}79ñÿ&æøÕ"	²%ÒE: ©
+õ ášx…	›
+›¬46ñÿ&æø¿–"	°%ÚE: Ö
+õ ášx…	º
+ºË;=ñÿ&æøÔ"	®%ŞE: ğ
+õ ášx…	¢
+¢´'tñÿ&æøÔ"	®%ŞE: ×
+õ ášx…	¤
+¤¶'tñÿ&æø­·"	æ$îE: ë
+õ ášx…	å
+åä>Añÿ&æø‘Ã"	š%œE: Èñ ášx…	†
+†ë-1íû&æøè"	²8ÄD9 ßñ ášx…	»
+£4?íû&æøÄ"	ú<ÜD9 ¢ñ ášx…	Ÿ
+—@Díû&æøûù"	Š=æC8 œñ ášx…	w
+HLíû&æø”ó"	¼>äE: ½
+õ ášx…	–
+–¦fmñÿ&æøÎ"	œ °$E: ³
+õ ášx…	Ã
+ÃĞceñÿ&æø†"	¶ „$E: Ù
+õ ášx…	¥
+¥·'tñÿ&æøÀ°"	´ ’$H= Ûô ášx…	ã
+ãá3KôúÑæøÀ°"	´ ’$E: ¦ñ ášx…	¶
+¶Èqsíû&æøƒ›"	Â"˜$D9 óñ ášx…	
+’™ilíû&æø»Ö"	Ô#¼$E: éñ ášx…	²
+’²mpíû&æø»Ö"	Ô#¼$H= §İ‘›Õ†	
+#Â46‚…‡æúâ¡Ç"	Ü/Î5H= °İ‘›Õ†	%
+#Ç<?‚…‡æûâ¡Ç"	Ü/Î5E: ãñ ášx…	Ø
+ŒÂZ[íû&æøâ¶"	ä>è E: ¾ñ ášx…	ê
+êèXYíû&æøâ¶"	ä>è E: ¿ñ ášx…	ä
+äã\^íû&æøÙ…"	Š?² J? Úİ‘›Õ†	
+­BE‚…‡æüâ‚ÿ"	Ì56J? ìİ‘›Õ†	ƒ
+ƒƒGJ‚…‡æıâ—"	Î8ô4I> Ü‘›Õ†	›
+Æ•XZƒ„&æÿâ«ß"	¾;¨=H= ªÜ‘›Õ†	
+‚ÖSVƒ„&æşâê"	Ü;=É4x
+trips(€ idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+Hall"
+Luib"
+Salen"
+School"
+Square"	
+Achmore"	
+Bunoich"	
+Ratagan"	
+Station"
+
+Badicaul"
+
+Blaich 2"
+
+Car Park"
+
+Catlodge"
+
+Invervar"
+	Bunlossit"
+	Duirinish"
+	Kirk Brae"
+	Loch View"
+	Park Road"
+
+Abbeyfield"
+
+Duror Hall"
+
+Farm House"
+
+The Square"
+Achaphubuil"
+Albert Road"
+Camusnagaul"
+Letterfearn"
+Post Office"
+West Laroch"
+Cluny Square"
+Jenkins Park"
+North Corran"
+Shiel Bridge"
+Station Road"
+Bridge of Coe"
+Treslaig Hall"
+Mulroy Terrace"
+Old Ferry Road"
+Onich Old Town"
+Upper Inverroy"
+Abertarff Place"
+Ardgour Primary"
+Banavie Primary"
+Gergask Surgery"
+Glencoe Primary"
+Guisach Terrace"
+Little Learners"
+Abhainn Cottages"
+Clanranald Place"
+Crafts and Things"
+Fassfern Cottages"
+Inverinate Stop 1"
+Lochduich Primary"
+St Brides Primary"
+Ben Alder Cottages"
+Kilchuimen Primary"
+Walter Cameron Way"
+Auchtertyre Primary"
+Duror Primary School"
+Spean Bridge Primary"
+Dalwhinnie Distillery"
+Dalwhinnie Apiary CafÃ©"
+Tor an Eas (Glenfinnan)"
+Ardverikie Estate Office"
+Lochcarron Primary School"
+Ballachulish Primary School" 
+Kinloch Rannoch Primary School"!
+Inverinate Stop 2 (Home School)" " " &" '" @" K" M" Z" t" u" v" }" €" €" "" ‚" ‚" ƒ" …" …" …" …" …/" …€" †S" ‡d" ˆ" ˆ" ‰" ‰" Š" Š" Š" Š" Š/" ‹" ‹" ‹/" Œ" Œ" ŒÇ" " /" " " /" " "" /" ’" ’" ’" “" “V" ”" ”" •" •" –" —" —" —" š" š" š" š"" ›" ›" ›" "  "  "  " ¡" ¡" ¡ó" ¢" ¢" £" ¥" ¦" §" ª" ª" ª" «" ¯" ¯" ¯" °" °I" ³" ´" ´"" µ" µ" µ" ¶" ¶" ¶s" ·" ¹" ¹" º" º"" »" »" »" ¼" ¼¥" ½
+" ½"" ½`" ¾
+" ¾"" ¿
+" ¿" ¿" À" À" Á
+" Á" Â(" Ã" Ã" Ä" È" É" ÉH" Ê" Ê" ÊŞ" Ë0" Ì." Í" Î" Î" ÎH" Ï" Ï" ÏH" Ğ" Ğ" Ó" Ó" Ó" Ô
+" Ô" Ô." Õ
+" Õ" Ö" ×
+" ×" ×è" Ø" Ù" Ù" Û" Û" Ü" Ü" İ." Ş
+" à" áÑ" â" â
+" â." â:" ã" ã
+" ä" ä1" å" å" åL" ç" ç2" è" é
+" é." ê" ê" ë" ë" ë" ë" ëT" ì	" í" í˜" ï" ğ" ñ" ò" ò
+" ò" ó" óf" ô" ô³" õ" õ" ö" ÷" ÷" ø" ø
+" ø" ø" ù" ú" û" û" ü" ı
+" ı" ÿ
+" ÿ1{ PÏ¹@Çˆ"c	Ÿ¢ò",8(		8
+  
+"' :!
+' 	#) ­ ò”˜‰"“	ŸÚ:²I:#D  	%		 11/
+0
+@22n" 
+131?
++#		),%	 #		 	9"+ T —zÍî"<	Ÿ+Š&	
+  " 	~ B   ` ç¸9d3\¨"I	ä°Š**2RB&
+* ,$
+
+ "
+   [ ‰¯~Ÿğ"C	‚Èò"
+"
+
+{ ÔhCÂ	"c		êò	k5#!	!+)	%!AQ1))!7
+'
+7+!~ ª« ¯€ü"e	¨	Ä	ú /#	!			13!  
+ 
+N ’»4« ñË"5	Ğ”º*^.& 
+	'	&  
+N •~hCÈÓ"7	’òÂ"$0  %
+&	 % UX0š>Ş•"w	Ÿ‚%Â	B
+
+ 		 .
+"$
+
+
+	  *F"
+ 
+
+"k ˆó
+½2y­"S	º¼(²  !)G
+ /	c7
+	% ^2. ·c/¦:"	¬ä8B  N –½2p8´j"7	à„'Â	 "6
+<6
+Z(b	z2b"(2^2F 	G ¼kó
+¾™"/	ôŠ)¢		%!!	 % ‰ xûY#[ú"s	º2²' 	/&
+ %#	&,"
+"&3)08;'
+"/ kßO"	ææ)J	#		!)) ˜p8ÿ-®S"	®²(2  
+. 
+ % Y# I"	Ø*"^ ÆÊ;Û*§€"E	´ ’$ú
+%
+_"A,#
+mP/#A,5.!%""3 =
+$MS	9 Öœ)ûè¿" 	¢ò2j 
+(	 ª ı–°.lõ"‘	Â6ª7  +5?	g%7!;	C 	 	#
+
+&!&'
+7());f{2[ -:C,1 
+
+
+ *
+F „&Ú5íÃ"-	¨4šB 8& h
+$ N,,  8j ¦:ÒA]^"S	Êœ9²#4A%%%*6. "	&J*( ,   ,? ”ş"{1ã÷"'	‚Ş5‚ 	
+
+ M' |„%á,m‚"	Â6*
+>F  ²_ŒG"
+	¬°6	
+# ïÒAv“N"	¬Ô6& ‹›_¢š"	¤À6"
+ & b{1–ÙL"	²ü5*)
+ ;) ¤c/ÁJ"	 â82  ¥á,ş"ÅH"	Úî5
+(! â‡7rK"
+	Ş*®. ä‡7}˜™"	Ş*®B
+
+0 İ}†©‘"	º*†J   
+ *. µ`(‡7Ì†"	Ú*ÔB 	2 Ñ×!`(‡º"	ô*ªR  
+ œ†×!oE"	€+¬
+d Ü£?Õ+ê"K	°8Ä’
+
+ r5
+	 :U345	! ŸÕ+aŠD"
+	ø<Ü
+D WaQnÎ"/	Š=ä¢d  K0 "<:0
+( gè$e'åM"	Ô#¼$23- 
+)Ü u’<…ƒw"Ä	ˆ?² ò	 
+	 	?ƒ1e) ++?9
+#3	29V
+
+	s8		 '&-
+#%3!#.$!"3#CD1.'.7'G*#'3 M%11- #!_ 9 1 	 	1%	[ TQ‘=ôƒ"D	¾>âò4(f2„
+@ 	*( øà6’<›V"	ä>è *
+) g ¶tÉĞ—"O	Ü/Î5¢  $,X 
+
+
+
+. 8	
+
+
+Ï ³qféë"·	 A®4Â	31	+%3%  
+ %
+!1S#)%!	#1#	# 	
+
+%
+
+3
+)-
+		W A!] RÉùöŠ"E	Ì56ú
+		&		 $ $
+.v …ùìB‹‚"]	Ò8ö4Ú 
+ $
+$0& R2"	& 	  & 4(*2
+8
+" ¬iZ“F"	Ü;”=	[ sæiÄÀ"D	 A²<ò#
+	'  	!/
+d ¡ZØ ±Œ"L	¾;¨=’ 	(	‚0&
+
+ 
+( 	
+ 	$

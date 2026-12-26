@@ -1,0 +1,551 @@
+íäx
+stops(Ä id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddressarrival_timesdeparture_timesroute_start	route_end
+route_daystype
+exceptionsroute_frequencies	timetable	longitudelatitudepostcoderoute_schedule"
+8"
+75"
+79"
+81"
+982"
+983"
+985"
+986"
+987"
+989"
+990"
+991"
+992"
+Cardea"
+Castor"
+Farcet"
+Lay by"
+Public"
+School"	
+#007361"	
+#9E6828"	
+Bifield"	
+Bretton"	
+Fengate"	
+Hampton"	
+Nursery"	
+PE7 3AR"	
+PE7 3DB"	
+PE7 3RF"	
+PE7 3RP"	
+PE7 3SX"	
+PE7 3UA"	
+PE7 3UP"	
+Private"	
+Stilton"	
+Tuesday"
+
+09:00:00"
+
+09:30:00"
+
+09:45:00"
+
+10:15:00"
+
+10:30:00"
+
+10:45:00"
+
+11:00:00"
+
+11:10:00"
+
+11:15:00"
+
+11:45:00"
+
+12:00:00"
+
+12:30:00"
+
+12:45:00"
+
+13:00:00"
+
+13:45:00"
+
+13:50:00"
+
+14:10:00"
+
+14:15:00"
+
+14:20:00"
+
+14:30:00"
+
+14:45:00"
+
+14:50:00"
+
+15:00:00"
+
+15:10:00"
+
+15:15:00"
+
+15:30:00"
+
+15:40:00"
+
+15:45:00"
+
+16:00:00"
+
+16:15:00"
+
+16:30:00"
+
+Alwalton"
+
+Copeland"
+
+Goodacre"
+
+Route H2"
+
+Thursday"
+
+Woodston"
+	Ailsworth"
+	E06000031"
+	E10000003"
+	Eastfield"
+	Millfield"
+	Route H16"
+	Wednesday"
+
+2026-07-01"
+
+2026-07-02"
+
+2026-09-15"
+
+2026-09-17"
+
+2026-12-01"
+
+2026-12-02"
+
+Beverstone"
+
+Chesterton"
+
+Folksworth"
+
+Longthorpe"
+
+Stanground"
+
+The Talbot"
+Five Arches"
+Main Street"
+Old Fletton"
+Hampton Vale"
+Orton Wistow"
+Peterborough"
+Valence Road"
+Woburn Close"
+Andrews Close"
+Botolph Green"
+Cheyney Court"
+Hampton Beach"
+Hanover Court"
+Kestrel Court"
+Orton Goldhay"
+Cambridgeshire"
+Orton Brimbles"
+Orton Malborne"
+35a Main Street"
+Hampton Hargate"
+Leighton School"
+Orton Waterville"
+Week 1 - Tuesday"
+Week 2 - Tuesday"
+Week 3 - Tuesday"
+Week 4 - Tuesday"
+Herlington Centre"
+Orton Longueville"
+Week 1 - Thursday"
+Week 2 - Thursday"
+Week 2 - Wednesday"
+Week 3 - Wednesday"
+Week 4 - Wednesday"
+Cathedral Green Court"
+Lay-by, 43 Oundle Way"
+FREQ=MONTHLY;BYDAY=1TU"
+FREQ=MONTHLY;BYDAY=3TU"
+FREQ=WEEKLY;INTERVAL=4"
+Maples Sheltered Accom"
+Royce House, Hedda Way"
+Stilton Primary School"
+Elm Road [village pond]"
+The Peterborough School"
+2026-05-19T00:00:00.000Z"
+2026-05-26T00:00:00.000Z"
+2026-05-28T00:00:00.000Z"
+2026-06-02T00:00:00.000Z"
+2026-06-03T00:00:00.000Z"
+2026-06-04T00:00:00.000Z"
+2026-06-09T00:00:00.000Z"
+2026-06-17T00:00:00.000Z"
+2026-07-08T00:00:00.000Z"
+2026-12-08T00:00:00.000Z"
+2026-12-10T00:00:00.000Z"
+2026-12-15T00:00:00.000Z"
+2026-12-16T00:00:00.000Z"
+2026-12-17T00:00:00.000Z"
+2026-12-22T00:00:00.000Z"
+2026-12-23T00:00:00.000Z"
+2026-12-29T00:00:00.000Z"
+2026-12-30T00:00:00.000Z"
+2027-01-05T00:00:00.000Z"
+2027-01-19T00:00:00.000Z"
+Burystead off Church St."
+Fengate Mobile Home Park"
+Bellamy Court South Street"
+Lapwings Apartments Matley"
+Maud Swift Court Fleet Way"
+St Michael's church school"
+Stephenson Court Granby St"
+Tuckers Court South Street"
+Waterhouse Manor Care Home"
+Castor Lodge, Country Court"
+Lincoln Gate off Cobden Ave"
+Napier Place off Wistow Way"
+Peterborough Mobile Library"
+Eaglesthorpe off St Pauls Rd"
+Cambridgeshire Mobile Library"
+Cranberry Court Kempley Close" 
+Earl Spencer Court Oundle Road" 
+Kimbolton Court off Cobden Ave" 
+Sugar Way - outside Kiddi Caru"!
+Copeland, Bretton, Peterborough"!
+Greengate Court off Norman Road"!
+Heritage Court off Eastfield Rd"!
+Millfield Court Dogsthorpe Road"#
+!Newark Hill Close Shops / New Ark"#
+!Stars Day Nursery, Oakdale Avenue"%
+#Kingfisher Court off Coneygree Road"%
+#Nursery, Hampton Vale, Peterborough"&
+$Bifield, Orton Goldhay, Peterborough"&
+$Hanover Court, Bretton, Peterborough"&
+$Kestrel Court, Bretton, Peterborough"&
+$Main Street, Ailsworth, Peterborough"'
+%Goodacre, Orton Goldhay, Peterborough"'
+%Hinchcliffe Retirement Housing Scheme"'
+%The Peterborough School, Peterborough"(
+&Andrews Close, Ailsworth, Peterborough"(
+&Fengate Mobile Home Park, Peterborough"(
+&Woburn Close, Longthorpe, Peterborough")
+'Five Arches, Orton Wistow, Peterborough")
+'School, Farcet, Cambridgeshire, PE7 3AR"*
+(Beverstone, Orton Brimbles, Peterborough"*
+(Longueville Court Care Home, The Village"+
+)Castor Lodge, Country Court, Peterborough"+
+)Lay by, Alwalton, Cambridgeshire, PE7 3UP"-
++Cheyney Court, Orton Malborne, Peterborough".
+,The Talbot, Stilton, Cambridgeshire, PE7 3RP".
+,Valence Road, Orton Waterville, Peterborough"/
+-Heritage Court off Eastfield Rd, Peterborough"/
+-Leighton School, Orton Malborne, Peterborough"/
+-Millfield Court Dogsthorpe Road, Peterborough"0
+.Botolph Green, Orton Longueville, Peterborough"1
+/Herlington Centre, Orton Malborne, Peterborough"2
+035a Main Street, Farcet, Cambridgeshire, PE7 3DB"2
+0St Michael's church school, Cardea, Peterborough"3
+1Cathedral Green Court, Peterborough, Peterborough"4
+2Burystead off Church St., Stanground, Peterborough"4
+2West Town Richard Barnes Centre Fitzwilliam Campus"5
+3Maples Sheltered Accom, Orton Goldhay, Peterborough"5
+3https://peterboroughlibraries.org.uk/mobile-service"6
+4Bellamy Court South Street, Stanground, Peterborough"6
+4Cranberry Court Kempley Close, Hampton, Peterborough"6
+4Tuckers Court South Street, Stanground, Peterborough"7
+5Maud Swift Court Fleet Way, Old Fletton, Peterborough"7
+5Royce House, Hedda Way, Hampton Hargate, Peterborough"8
+6Earl Spencer Court Oundle Road, Woodston, Peterborough"8
+6Stephenson Court Granby St, Peterborough, Peterborough"8
+6Sugar Way - outside Kiddi Caru, Woodston, Peterborough"9
+7Lincoln Gate off Cobden Ave, Peterborough, Peterborough"9
+7Napier Place off Wistow Way, Orton Wistow, Peterborough"9
+7Waterhouse Manor Care Home, Hampton Beach, Peterborough":
+8Eaglesthorpe off St Pauls Rd, Peterborough, Peterborough":
+8Greengate Court off Norman Road, Eastfield, Peterborough":
+8Lapwings Apartments Matley, Orton Brimbles, Peterborough":
+8Stilton Primary School, Stilton, Cambridgeshire, PE7 3RF"<
+:Kimbolton Court off Cobden Ave, Peterborough, Peterborough"<
+:Lay-by, 43 Oundle Way, Chesterton, Cambridgeshire, PE7 3UA"<
+:Newark Hill Close Shops / New Ark, Eastfield, Peterborough"=
+;Stars Day Nursery, Oakdale Avenue, Stanground, Peterborough">
+<Elm Road [village pond], Folksworth, Cambridgeshire, PE7 3SX"?
+=Kingfisher Court off Coneygree Road, Stanground, Peterborough"@
+>Tue Dec 29 2026 10:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 29 2026 13:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 29 2026 14:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Tue Dec 29 2026 15:15:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 09:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 09:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 10:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 11:15:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 12:00:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 13:45:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 14:30:00 GMT+0000 (Coordinated Universal Time)"@
+>Wed Dec 30 2026 15:15:00 GMT+0000 (Coordinated Universal Time)"D
+BHinchcliffe Retirement Housing Scheme, Orton Goldhay, Peterborough"K
+ILongueville Court Care Home, The Village, Orton Longueville, Peterborough"P
+NWest Town Richard Barnes Centre Fitzwilliam Campus, Peterborough, Peterborough"é
+ãhttps://www.cambridgeshire.gov.uk/residents/libraries-leisure-culture/libraries/visit-a-library/mobile-libraries/find-a-mobile-library-stop"ˆ
+ÛTue Jan 05 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 01 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Sep 07 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 09:45:00 GMT+0000 (Coordinated Universal Time),Tue Dec 07 2027 09:45:00 GMT+0000 (Coordinated Universal Time)"ˆ
+ÛTue Jan 05 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 01 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Sep 07 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 10:45:00 GMT+0000 (Coordinated Universal Time),Tue Dec 07 2027 10:45:00 GMT+0000 (Coordinated Universal Time)"ˆ
+ÛTue Jan 05 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Jun 01 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Sep 07 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 13:50:00 GMT+0000 (Coordinated Universal Time),Tue Dec 07 2027 13:50:00 GMT+0000 (Coordinated Universal Time)"ˆ
+ÛTue Jan 05 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Jun 01 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Sep 07 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 14:20:00 GMT+0000 (Coordinated Universal Time),Tue Dec 07 2027 14:20:00 GMT+0000 (Coordinated Universal Time)"ˆ
+ÛTue Jan 05 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Mar 02 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue May 04 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Jun 01 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Jul 06 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Aug 03 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Sep 07 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 15:10:00 GMT+0000 (Coordinated Universal Time),Tue Dec 07 2027 15:10:00 GMT+0000 (Coordinated Universal Time)"ˆ
+ÛTue Jan 19 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 16 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 17 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Oct 19 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 16 2027 14:45:00 GMT+0000 (Coordinated Universal Time),Tue Dec 21 2027 14:45:00 GMT+0000 (Coordinated Universal Time)"ˆ
+ÛTue Jan 19 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Feb 16 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Aug 17 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Oct 19 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Nov 16 2027 15:40:00 GMT+0000 (Coordinated Universal Time),Tue Dec 21 2027 15:40:00 GMT+0000 (Coordinated Universal Time)"	>?åFJ@"	Q˜HIJ@"		·—∆GJ@"	
+◊£p=
+œø"	]Pﬂ2ßœø"	È∑ØGJ@"	N^Ù‘ø"	à◊ıFJ@"	†¶ñ≠IJ@"	˚ÀÓ…√“ø"	Zd;ﬂGJ@"	$ò¿≠ª—ø"	'fΩ â–ø"	*ëD/£X“ø"	.≠Üƒ=ñ÷ø"	1ô*ïDJ@"	2ÊÆ%‰É“ø"	6Ò∫~EJ@"	6´>W[IJ@"	=
+◊£pEJ@"	>ñ>tA}œø"	?W[±øDJ@"	K∞8ú˘’Ãø"	M€ø≤“DJ@"	O;¸5YGJ@"	e‚X?J@"	f1±˘∏JJ@"	f˜‰a°>J@"	j˚WVöî“ø"	u´Á§˜ç”ø"	v√∂Eô‘ø"	w-!ÙlŒø"	w€ÖÊ:ç“ø"	xºW≠L“ø"	xπàÔƒ¨—ø"	|
+ÄÒJJ@"	Ÿ=yXDJ@"	à.®oôGJ@"	å-9(IJ@"	åÛ7°’ø"	ê1w-!‘ø"	ëÌ|?5FJ@"	íÆô|≥IJ@"	ì„NÈ`˝’ø"	ñ®©ek—ø"	ó≈ƒÊ„⁄“ø"	òLåJÍÃø"	üFè6“ø"	ü´≠ÿ_FJ@"	£ÈÏdpî–ø"	®W 2ƒIJ@"	≠/⁄r.Õø"	Æûìﬁ7æ“ø"	≤ùÔß∆GJ@"	≥^ÂDKJ@"	µ√_ì5FJ@"	∑ÕuEJ@"	∑ÓÊ©IJ@"	π•’ê∏«Œø"	∫I+á÷ø"	∫N#-ïKJ@"	ª'µ>J@"	¡9#J{ÉÀø"	√¯¸0FJ@"	ƒ|yˆIJ@"	ƒîH¢óEJ@"	≈Ueﬂ¡Àø"	À-≠ÜƒEJ@"	ÃHø}–ø"	ÕhÜ¨“ø"	·ì©ÇQ—ø"	Â
+Ôrﬂ’ø"	Ëj+ˆóEJ@"	Ôê⁄ƒIJ@"	˘⁄3K‘–ø"	˙
+“åEGJ@"	˚Ë‘ïœÚ–ø"	˛EÅ>ëÀø" " " Ñ" ¶/" ™/" ´/" ¨" ¨/" Æ/" ∞" ∞/" ±/" ≤/" µ/" ∂/" ∑/" ∏/" π/" ∫/" º/" æ/" ø/" ¡/" ¬/" √/" ƒ" ƒ/" ∆" «/" …/"  /" À" À/" Õ/" Œ/" œ/" —/" ”/" ’/" ◊/" ÿ/" €/" ﬂ/" Ê/" Ë/" È/" Í/" Î/" /" Ú/" Û/" Ù" ˜/" ¯/" ˙/B8 Ûzß–aJ	]
+Iπ,-ãìOPÅ‘º¡"	êB8 “zß–aJ	d
+IΩ(*ãìOPÅ‘è´"	?¨@6 Âsß–aJ	h
+∑,-äí#Å‘¢Ω"	Ú;D9 ⁄zß–aJ	§
+ƒ&'ãìOPÅ‘»ß"	 
+B7 ÓF ©œkK	~
+WÂ34ô#¸˘¨î"	Ù¢A6 ‚	tß–aJ	\
+`¿7:çï#Å‘©ô"	ƒ¨G< ˜|ß–aJ	¶
+`ﬁ7:éòOUÅÙ‘üÜ"	ˆÙB7 ÍF ©œkK	
+C≈ 69ô#˝˘®™"	¬ÿA6 ›sß–aJ	D
+Æ$%äí#Å‘ù≥"	¶ÑA6 Îsß–aJ	i
+∏&'äí#Å‘° "	ºÇC8 Örß–aJ	c
+Yø$%àê#RÅ‘∞∫"	≤¨A6 ‘	tß–aJ	V
+l¬<?çï#Å‘û±"	‡ÙD9 Ôxß–aJ	û
+l‚$%âëGSÅ‘û±"	‡ÙF; Å|ß–aJ	b
+q»./éòOUÅÚ‘ä∏"	†÷D9 Èrß–aJ	ª
+jˆ01àê#RÅ‘Æ…"	ﬁ»D9 Ùrß–aJ	Ç
+j”@Aàê#RÅ‘Æ…"	ﬁ»C8 ÷rß–aJ	
+j∂,-àê#RÅ‘∆¬"	‚»C8 „rß–aJ	E
+j∫(*àê#RÅ‘é¿"	–‚C8 ◊rß–aJ	e
+wÃ&'àê#RÅ‘«ã"	æÚG< Ú|ß–aJ	√
+w˜25éòO!UÅÛ‘ÕÃ"	 ⁄C8 Árß–aJ	v
+mÕ./àê#RÅ‘åà"	ê∏C8 ‹rß–aJ	f
+m∆25àê#RÅ‘£Å"	∫ÆC8 rß–aJ	p
+m <?àê#!RÅ‘£Å"	∫ÆC8 —F ©œkK	Ö
+XË)+ô#˚˘áö"	ﬁ˙9C8 ˘rß–aJ	
+_µ7:àê#!RÅ‘≠•"	Ù≤!B7 ÇF ©œkK	[
+"«;@ô#˛˘ëæ"	÷‡;C8 ËF ©œkK	Ñ
+"„&(ô#˙˘µú"	∞é<G< ˆuß–aJ	±
+MÀ7:áó#TÅÏ‘Ö∑"	¸%ÄB7 ˇsß–aJ	Ü
+aº()äí#!Å‘Àâ"	¢ ∏G< ﬂuß–aJ	®
+a‡25áó#TÅÎ‘ÑÇ"	⁄'¶
+D9 Ïxß–aJ	¨
+a‰&'âëGSÅ‘ÑÇ"	⁄'¶
+G< Òuß–aJ	•
+a›<?áó#TÅÌ‘ÑÇ"	⁄'¶
+G< ¸|ß–aJ	°
+a€$%éòOUÅÓ‘ÑÇ"	⁄'¶
+B7 Ñsß–aJ	“
+a¯25äí#Å‘ÑÇ"	⁄'¶
+A6 €sß–aJ	}
+a–<?äí#Å‘†§"	∫)⁄D9 ‰yß–aJ	Ø
+L·./åîGQÅ‘¥õ"	Ä-»D9 Êyß–aJ	∞
+L…,-åîGQÅ‘¥õ"	Ä-»G< ¯uß–aJ	≤
+LÊ(*áó#TÅÍ‘¥õ"	Ä-»G< ‡|ß–aJ	´
+H⁄<?éòOUÅı‘≈∂"	™$¨B7 ˛	tß–aJ	≠
+H‹25çï#Å‘≈∂"	™$¨G< ˙|ß–aJ	É
+oŸ(*éòOUÅ‘≤í"	ÿ!ÇB7 ﬁ	tß–aJ	™
+÷@Bçï#Å‘çò"	ˆ!îG< É|ß–aJ	£
+gﬂ,-éòO!UÅÒ‘ïπ"	∏&ÏB7 ı	tß–aJ	ü
+^ÿ$%çï#Å‘ª¶"	∫(ñC8 ÿN ©œkK	
+¡8=ö#Äˇ˘óñ"	˛-¿G< ·|ß–aJ	ú
+æ&'éòOUÅÔ‘√ì"	à1˙	B7 ”	tß–aJ	ù
+Z’(*çï#Å‘øÉ"	ﬁ1‘B7 Ÿ	tß–aJ	õ
+Z—&'çï#Å‘øÉ"	ﬁ1‘B7 Ì	tß–aJ	¥
+ZÈ/1çï#Å‘øÉ"	ﬁ1‘B7 ˚	tß–aJ	≥
+ZÁ./çï#!Å‘øÉ"	ﬁ1‘B7 Ä	tß–aJ	¢
+Z◊,-çï#Å‘øÉ"	ﬁ1‘B7 ˝
+{ß–aJ	†
+œ?BèñO!Å‘Œƒ"	Ã1ﬁC8 ’N ©œkK	n
+Œ>Aö#ÄÄ˘Øê"	‡-§ ≥@x
+trips(Ä idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+Lay by"
+School"	
+Bifield"	
+Nursery"
+
+Copeland"
+
+Goodacre"
+
+Bala Court"
+
+Beverstone"
+
+The Talbot"
+Five Arches"
+Roman Drive"
+Valence Road"
+Woburn Close"
+Botolph Green"
+Cheyney Court"
+Hanover Court"
+Kestrel Court"
+Marriots Drove"
+35a Main Street"
+Leighton School"
+Herlington Centre"
+Village Main Street"
+Cathedral Green Court"
+Lay-by, 43 Oundle Way"
+Figtree Pinetree Close"
+Maples Sheltered Accom"
+Richard Barnes Centre,"
+Royce House, Hedda Way"
+Stilton Primary School"
+Sunflower Seed Nursery"
+Elm Road [village pond]"
+The Peterborough School"
+Burystead off Church St."
+Cherry Blossom Care Home"
+Fengate Mobile Home Park"
+Bellamy Court South Street"
+Keys Park off Parnwell Way"
+Lapwings Apartments Matley"
+Maud Swift Court Fleet Way"
+St Michael's church school"
+Stephenson Court Granby St"
+Waterhouse Manor Care Home"
+Bus Stop, Middle St/Overend"
+Lincoln Gate off Cobden Ave"
+Napier Place off Wistow Way"
+Eaglesthorpe off St Pauls Rd"
+Larch Grove off Sycamore Ave"
+Cranberry Court Kempley Close" 
+Earl Spencer Court Oundle Road" 
+Kimbolton Court off Cobden Ave" 
+Newborough School, School Road" 
+Sugar Way - outside Kiddi Caru"!
+Greengate Court off Norman Road"!
+Heritage Court off Eastfield Rd"!
+Millfield Court Dogsthorpe Road"#
+!Newark Hill Close Shops / New Ark"%
+#Kingfisher Court off Coneygree Road"'
+%Hinchcliffe Retirement Housing Scheme"(
+&outside Arthur Mellows Village College"*
+(Longueville Court Care Home, The Village"4
+2West Town Richard Barnes Centre Fitzwilliam Campus"  " "" 4" W" Ä" Ä#" Ä5" Åk" Ñ" Ö" Ö#" Ü" Ü" á#" à" ä" ä#" ã" ã#" å"" å#" ç>" é#" é/" ëT" í" í" ó" ò&" ô" ö" õ" õD" ù" ü" ü
+" ¢" §" §" ¶" ß" ß" ß/" ™/" ´" ´/" ¨" ¨/" ≠" Æ" Æ/" Ø<" ∞" ∞" ∞" ∞/" ±" ≤/" ≤;" ≥" ¥/" µ" µ" µ" µ/" ∂*" ∂/" ∑" ∑/" ∏/" π" π/" ∫" ∫" ∫/" ª/" º/" Ω" Ωc" æ" æ" æ/" ø/" ¿3" ¡/" ¬/" √/" ƒ" ƒ/" ≈" ≈" ∆" «/" »/" …" …/"  "  /" À" À" À" À/" Ã/" Õ/" Œ/" œ"" œ/" –" —" “"" ”"" ”/" ‘!" ‘<" ’" ’" ’"" ’/" ◊" ◊"" ◊$" ◊/" ÿ"" ÿ/" Ÿ"" ⁄"" €" €"" €/" ‹"" ‹/" ‹T" ›" ›"" ﬁ" ﬁ"" ﬂ" ﬂ"" ﬂ/" ‡"" ‡/" ·" ‚"" ‚(" „"" Â/" Ê" Ê" Ê" Ê"" Ê/" ÊÑ" Á"" Ë" Ë"" È"" È/" Í"" Í/" Î/" Ï"" Ï/" Ì" Ì"" Ó" Ó"" Ô" "" /" Ò" Ú" Ú"" Ú." Û"" Û/" Ù" ı"" ˆ" ˆ"" ˆ/" ˜" ˜" ˜/" ¯" ¯" ¯"" ¯/" ˘" ˙/" ˚"" ¸" ¸" ¸"" ˝" ˇ" ˇ"" ˇ•Å Mø2Åc"j	ü ÚTLV\L L,<0Ó¨N<L0*T F2.N B.Ä=jR:,
+™.,bVV&4H'∂}PA0/>K8S*Q ISG;?
+Ô∑i5+ „ü*†^ñ"	üî26j#û=R9l-h ◊ú1ﬁã¡"O	¬'“
+öO7] 1?w	M!kEØ	 W©/C	U9 /B ∆è4…:¿Ù")	Ä-»Ç!?2?"7VoÆ!  &0ür ˙Œ˜<Ã˚"Y	º"ü¬2
+
+BX^.*Rò
+ 
+$D§V$X
+ <r( ( 2"2 $( ?+f ‡•+y!ÈH"O	¬'“
+öO7] 1?w	M!kEØ	 W©/C	U9 /C ÌΩ7£.—u"+	Ä-»í!(('Q&-"7Vo/'2y
+%/ ∞†ò `@"	Ù¶BN,¯ÔvCb5ü “ôÂ≠A"Ü	ºÇÍ /%		"*	(&B
+ 
+6V@V>HxÄàÜ, $ä9:>%^M&'PeZü$' .	
+
+
+NVSYM $ã S˘oPi"v	≤¨ö]1+]!,>-2!A 	
+ 
+6V@V>H ‹nÇàÆ|¥ràòõ	/6" πô?>"	¶ÑI »ëŒYZ"2	Ú;S	 íb.6" H'SKSè GÂëÄ÷"w	Ç ¨∫	#
+ 9 IS∞—EW$	 	m			
+ ++##AO%'	-)	!#c )		
+!5;— ⁄¢%ú1pN"π	‡Ú™f(
+11AsR9:$f
+Fd,TJ<F^Bl+§ù_±kô+7C?)!	 $ $ä9:>%^M&'PeZü$' .	fxÑ\|F0	¶C  2 . $ &  K7] ¬â	jx©"F	ƒ¨˙ 
+
+	 '§Bb$,
+6Bt22
+
+eO ƒélä≈"7	–‚∫
+2. m.	¶ê/g.-o JÎß;√b"X	†÷∫21s^	 	*aì;&^(:b+ÄÕ"* $.
+' B	  ƒ ‚ß;∏,Cﬂ"´	 ⁄⁄¥8c2	.÷
+¥
+
+$ 	!	 —0ß<ã6{6M&Âx±XÉ8ç4Éh	)
+ sO?Aâ)s	KOMôMá		
+
+e	v ›§¨sØ"^	∫Æ⁄LT"&%Ao
+ 
+2		+	7C• G%.	 8s ´lì[Ö"\	‚»¬Zè0â 7
+Ä-n D¶" 
+\44-Ö	ê Àìï9Iœ"x	ê¢∫
+NT"	%Ao
+ 
+2		+	7C• m.	 8ä"
+	!âp ∑}«|·"Y	∫Æ¬Ñ. 3C;# 
+	
+8*bP 2oò<"
+*Fp0 
+
+,:Kw Õï9}¸L"`	ﬁ»“ 7
+Ä-n D¶8 ÙM¶i&§Eu	A']/% _2-5+-2!.ÿ OÛ)Îwa"¡	∏&¯∫$ * ì#UU !#-5K7-)%?!3%u	A;!=5A%%ïÅ7939CS{πÖµe[	 *"6ZÇ¥$6ràµ¶u4%']%<îb)
+]
+`î ˆ«§ÓÉ"{	Ù≤! Æ[	 x	
+ Í)4A/%++ !!#-5K7-)%?	3%u	A']/% _2-5+-2!.• ±oéµW"ç	æÚ˙F 
+bƒ∏x8 
+%c2,&≤
+¥
+
+$ !	 —0ÒXAøj
+	 		+	7C• -1#	 V zîE–X"@	∞ñ<⁄Q-	#+ )!A&—®	iµ3	!  ü \Ef
+Då"â	ﬁˆ9 	 1 (>!
+	.!5X/æs,:V*
+,AXE C? ]_ cm#u!S+Q-ΩïÛÕó’SÉsë)AMÉKg°ÒØı#--3-)?/+1˚uüIÅ ®ò ÏÆÒ"h	¿ﬁ“-q ∂å§Í‚ŒÙ–æî4Z*Z(vlÑ˙
+>
+' :<$@Z8<ÙXv Ë∂6•+çù"]	¸%~“è}yeyBX^.*Rò
+ 
+$D§V$X
+ <r( ( 2"2 $( ?+p æàÇ-ód"X	Ü*ü∫9FAZ+>	$
+πé&Ä &N b2B	53c
+ 4`( ( 2*:
+" ?+n ∫Ç-∂6mÉ"V	¬'“
+∫O7]# 1?wMWKø	
+  
+ r)?~GAX Q˜<v°≥"A	¬'“
+Í, @6 4&r#
+o+Y-%  !/	#	Z ’ö$Ω7˛_"B	Æ5üÍ: >	U,q	 GII ≠"Up!81@@"} ¶gí5]a"g	‰2üÍc†2Y‚=àBL%æ2N/r			#3;E-·4
+	
+#2Ö!8[")8'BE[ ÄŸ(á"õ\"C	¬'“
+Í, @6 4&r#
+z1	*	 Ä*R2$
+8¢(@	U	+Ö B‹3â	~{"o	®$¨˙sxKdoW	
+cô#
+±>I,W ôN„ÄÈ¬Å8A]E;ISô?9#9Q:	))9S£A(÷ Í∏,Ñ0Rˇ"Ω	ˆÚ¢;    V&	p
+NåNö N f
+
+  $bDà$^`r"‘-¶?“]àâêCÓ_“I&§Eu	A?!?	 	 r7éá
+@:'.3^7- )	iwd ÿû8‹3ıq"L	ﬁ1“ä)e5+#'#'	-Â	!-O
+ M"'
+# 7=ç 9Yiâ! )	iwY ˝”Û)¯©"@	÷!Ç‚	,&N>.8*VV$î  )9	
+  µ ™jÅ/TF"û	‡Ú≤C%	
+$>Ñ$,  $bDàBb
+8
+L"‘-¶?“]àâêCÓ_“I&†A	
+
+$  0(*bN"""&D6.8
+
+ X_   ∞ Ôø2€'‘Ü"ñ	‰2üöc†2Y‚=àBL%æ\F;lQzKbïÆ3B)F.:6NndéZ"l2v:h.(
+(.*0F0!< #(A8O4YBf0» 8TédP\B		[		
+ü ºá"”ên"Ü	ä1¯	⁄'I+3)11ÑïÆ3B)F/h^b2déZ"l"V:,N.:
+D*0F0(#4#(=,-G9)©ó_£ ˜:i"â: 0(*H6"+ erkÚV"	¸-–B \0gi ‰≤&t ÊK"R	∫(ñ™ 
+	
+^\>
+
+ 06L
+Ê.(
+$(>.T,, *2"
+	<)Q+# ¥t h#=="	ﬁ1‘
+ I  ªrUÁ"2	†A™'Çü-µ1πCµ¨	√”ÒΩóïU)3'K[ 

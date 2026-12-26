@@ -1,0 +1,118 @@
+¬dx
+stops(Ä id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddressarrival_timesdeparture_timesroute_start	route_end
+route_daystyperoute_frequenciesroute_schedule	timetable	longitudelatitude
+exceptions"
+46"
+528"
+538"
+Monday"
+Public"
+School"	
+#21793B"	
+Route 6"	
+Route 9"	
+Tuesday"
+
+09:10:00"
+
+09:30:00"
+
+09:50:00"
+
+09:55:00"
+
+10:10:00"
+
+10:15:00"
+
+11:15:00"
+
+11:25:00"
+
+11:55:00"
+
+13:10:00"
+
+13:40:00"
+
+13:45:00"
+
+14:05:00"
+
+Mobile B"
+	E10000018"
+	Gilmorton"
+	Hollybush"
+	Wednesday"
+Ashby Magna"
+Ashby Parva"
+Peveril Road"
+Retreat Farm"
+Village Hall"
+Little Lunnon"
+Dunton Bassett"
+Leicestershire"
+Lutterworth Road"
+Willoughby Waterleys"
+2027-05-03,2027-10-18"
+FREQ=WEEKLY;INTERVAL=3"
+2027-01-12T00:00:00.000Z"
+2027-01-18T00:00:00.000Z"
+2027-12-14T00:00:00.000Z"
+2027-12-20T00:00:00.000Z"(
+&Hollybush, Ashby Parva, Leicestershire"(
+&School, Dunton Bassett, Leicestershire")
+'Main Street, opposite Morton‚Äôs Bistro"+
+)Peveril Road, Ashby Magna, Leicestershire"-
++Lutterworth Road, Gilmorton, Leicestershire"/
+-Little Lunnon, Dunton Bassett, Leicestershire"4
+2Retreat Farm, Willoughby Waterleys, Leicestershire"4
+2Village Hall, Willoughby Waterleys, Leicestershire"D
+BMain Street, opposite Morton‚Äôs Bistro, Gilmorton, Leicestershire"o
+mhttps://www.leicestershire.gov.uk/sites/default/files/2026-12/Mobile-library-B-timetable-Lutterworth-2027.pdf"±
+ÆMon Jan 18 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Feb 08 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Mar 01 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Mar 22 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Apr 12 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon May 03 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon May 24 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Jun 14 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Jul 05 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Jul 26 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Aug 16 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Sep 06 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Sep 27 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Oct 18 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Nov 08 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Nov 29 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Dec 20 2027 09:30:00 GMT+0000 (Coordinated Universal Time)"±
+ÆMon Jan 18 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Feb 08 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Mar 01 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Mar 22 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Apr 12 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon May 03 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon May 24 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Jun 14 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Jul 05 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Jul 26 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Aug 16 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Sep 06 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Sep 27 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Oct 18 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Nov 08 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Nov 29 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Dec 20 2027 09:55:00 GMT+0000 (Coordinated Universal Time)"±
+ÆTue Jan 12 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Apr 27 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Jun 29 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Oct 12 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 09:10:00 GMT+0000 (Coordinated Universal Time),Tue Dec 14 2027 09:10:00 GMT+0000 (Coordinated Universal Time)"±
+ÆTue Jan 12 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Apr 27 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Jun 29 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Oct 12 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 09:50:00 GMT+0000 (Coordinated Universal Time),Tue Dec 14 2027 09:50:00 GMT+0000 (Coordinated Universal Time)"±
+ÆTue Jan 12 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Apr 27 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Jun 29 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Oct 12 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 10:15:00 GMT+0000 (Coordinated Universal Time),Tue Dec 14 2027 10:15:00 GMT+0000 (Coordinated Universal Time)"±
+ÆTue Jan 12 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Apr 27 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Jun 29 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Oct 12 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 11:25:00 GMT+0000 (Coordinated Universal Time),Tue Dec 14 2027 11:25:00 GMT+0000 (Coordinated Universal Time)"±
+ÆTue Jan 12 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Apr 27 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Jun 29 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Oct 12 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 13:10:00 GMT+0000 (Coordinated Universal Time),Tue Dec 14 2027 13:10:00 GMT+0000 (Coordinated Universal Time)"±
+ÆTue Jan 12 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 02 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Mar 16 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 27 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue May 18 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 08 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 29 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Jul 20 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 31 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Oct 12 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 02 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 23 2027 13:45:00 GMT+0000 (Coordinated Universal Time),Tue Dec 14 2027 13:45:00 GMT+0000 (Coordinated Universal Time)"≥
+∞Mon Jan 18 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Feb 08 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Mar 01 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Mar 22 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Apr 12 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon May 24 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Jun 14 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Jul 05 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Jul 26 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Aug 16 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Sep 06 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Sep 27 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Nov 08 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Nov 29 2027 09:30:00 GMT+0000 (Coordinated Universal Time),Mon Dec 20 2027 09:30:00 GMT+0000 (Coordinated Universal Time)"≥
+∞Mon Jan 18 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Feb 08 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Mar 01 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Mar 22 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Apr 12 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon May 24 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Jun 14 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Jul 05 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Jul 26 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Aug 16 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Sep 06 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Sep 27 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Nov 08 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Nov 29 2027 09:55:00 GMT+0000 (Coordinated Universal Time),Mon Dec 20 2027 09:55:00 GMT+0000 (Coordinated Universal Time)"	°JÕ>J@"	V-≤ùÛø"	(a¶Ì_AJ@"	Ae¸˚åãÚø"	oÖ…TAJ@"	wÛTá‹@J@"	èç@ºÆCJ@"	õ”ñxÚø"	´!qè•èÚø"	¨s»^CJ@"	Æÿ_vO>J@"	º"¯ﬂJvÚø"	’Q˜»Úø"	ÓZB>Ë=J@"	ı-s∫,&Ûø"	˘ „4Ûø" " í" †" ≤" ’" ‚" Ê" Î" Ù9. S P#	
+"-(*	':5NB"	¿»9. T P#	
+,
+(*	'85A@"	†Œ69. U P#	!
+"1(*	'95OE"	ÑÆ#9. Q P#	
+/(*	';5LD"	†)¸9. R P#	
+%2(*	'=5KF"	‚7˛9. W P#	 
+%3(*	'<5GI"	Æ7Ù;0 X P#	.
+4)+&'?5HJ"	¢3ö;9. X P#	.
+4)+'75HJ"	¢3ö;;0 V P#	$
+0)+&'>5CM"	Ä4¸>9. V P#	$
+0)+'65CM"	Ä4¸>˝x
+trips(Ä idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+School"
+
+Ashgrove"
+	Hollybush"
+	Playgroup"
+
+Avon Drive"
+Peveril Road"
+Retreat Farm"
+Village Hall"
+Little Lunnon" " Ç" Ç4" Ñ" ä" ã" í" î" ñ" ò" ô" ô" ö" †" °" ¢" ©" ™" ±" ≤" µ" π" ∫" «"  " œ" –" ’" ’%" ›" ‚" Î" Û" ˙<  ) "(	˛
+†AjoüWÉ¡Á´uÅiÖw%	YÉ
+C 
+' "/	ÑÆ#¢4g;_{%:W6'('#-;!"<$. o *$'"[	†Œ6™23&
+xz*<%:(E,;0K4m#b{¨„? 3zØ®ØV'BM 9>[NA¥èåY0?Qd∑]  &"I	¬»Ú80
+&Wì+Q#å@ †‘JFöL:@NB8ê$
+F8	V
+j/ "	Ó7Ä	J:´_G*Ì +ΩA
+M' #(	"	¨7ˆ2Å [G= "(%")	†AÍz#M-
+ç,â8Gπ<]&	7OÅAã!y9u !"a	†)¸¬@Æ'<à">
+&R6:20
+,>,:R4B.*, .Ê8v$V*Æd éB<éL
+BÇ$~2»vÑ0

@@ -1,0 +1,705 @@
+À–x
+stops(€ id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddresspostcodearrival_timesdeparture_timesroute_start
+route_daystyperoute_frequenciesroute_schedule	timetable	longitudelatitude	route_end
+exceptions"
+28"
+29"
+77"
+339"
+342"
+346"
+349"
+350"
+352"
+354"
+355"
+356"
+357"
+358"
+939"
+941"
+946"
+B&B"
+Cafe"
+HC 3"
+Wick"
+Brims"
+Brough"
+Monday"
+Public"
+Reay 1"
+Reay 2"
+school"	
+#191970"	
+#695599"	
+Halkirk"	
+Herston"	
+KW1 4XA"	
+KW1 4XF"	
+KW1 4YB"	
+KW7 6HF"	
+Leaburn"	
+Lybster"	
+Marengo"	
+Private"	
+Tuesday"	
+far end"
+
+08:59:00"
+
+09:00:00"
+
+09:15:00"
+
+09:22:00"
+
+09:30:00"
+
+09:40:00"
+
+09:45:00"
+
+09:50:00"
+
+09:57:00"
+
+10:00:00"
+
+10:01:00"
+
+10:03:00"
+
+10:05:00"
+
+10:10:00"
+
+10:15:00"
+
+10:20:00"
+
+10:22:00"
+
+10:25:00"
+
+10:30:00"
+
+10:35:00"
+
+10:40:00"
+
+10:45:00"
+
+10:50:00"
+
+10:56:00"
+
+11:00:00"
+
+11:10:00"
+
+11:14:00"
+
+11:15:00"
+
+11:16:00"
+
+11:17:00"
+
+11:20:00"
+
+11:25:00"
+
+11:30:00"
+
+11:32:00"
+
+11:35:00"
+
+11:40:00"
+
+11:45:00"
+
+11:48:00"
+
+11:50:00"
+
+11:51:00"
+
+11:52:00"
+
+11:55:00"
+
+11:57:00"
+
+11:59:00"
+
+12:00:00"
+
+12:05:00"
+
+12:10:00"
+
+12:15:00"
+
+12:20:00"
+
+12:21:00"
+
+12:25:00"
+
+12:30:00"
+
+12:40:00"
+
+12:45:00"
+
+12:50:00"
+
+12:51:00"
+
+13:00:00"
+
+13:05:00"
+
+13:06:00"
+
+13:15:00"
+
+13:30:00"
+
+13:31:00"
+
+13:32:00"
+
+13:38:00"
+
+13:41:00"
+
+13:45:00"
+
+13:50:00"
+
+14:00:00"
+
+14:01:00"
+
+14:10:00"
+
+14:15:00"
+
+14:20:00"
+
+14:25:00"
+
+14:30:00"
+
+14:35:00"
+
+14:40:00"
+
+14:45:00"
+
+14:50:00"
+
+14:55:00"
+
+15:00:00"
+
+15:10:00"
+
+15:15:00"
+
+Cemetery"
+
+Comm Box"
+
+Highland"
+
+KW14 8SX"
+
+KW14 8XH"
+
+KW14 8YE"
+
+KW16 3PH"
+
+KW17 2QY"
+
+KW17 2RH"
+
+KW17 2RJ"
+
+KW17 2SN"
+
+Longhope"
+
+Sandwick"
+
+Thursday"
+
+West Mey"
+	Bettyhill"
+	Dale Farm"
+	Melvich 1"
+	Melvich 2"
+	Olad Brae"
+	S12000017"
+	S12000023"
+	The Cross"
+	Wednesday"
+	Westfield"
+
+2026-04-06"
+
+2026-05-04"
+
+Armadale 1"
+
+Armadale 2"
+
+Berriedale"
+
+Portskerra"
+
+South View"
+350,354,355"
+Dunnet Hall"
+Hope School"
+Lower Gills"
+Brora Mobile"
+Custom House"
+Halkirk Shop"
+Henrietta St"
+Laidnagullen"
+Quatre Braes"
+Reay Primary"
+Strathy East"
+house call 1"
+house call 2"
+house call 4"
+house call 6"
+Latheronwheel"
+Sandwick Hall"
+Strathy Point"
+Trantlemoor 1"
+Trantlemoor 2"
+Trantlemoor 3"
+Trantlemoor 4"
+Watten school"
+Braeburn Court"
+Forsinard RSPB"
+Melvich School"
+Orkney Islands"
+Strathy West 1"
+Strathy West 2"
+Watten nursery"
+Badanloch Sheds"
+Dunbeath school"
+Greenland Mains"
+South Ronaldsay"
+Strathy Point 1"
+Strathy Point 2"
+Strathy Point 3"
+Booky McBookface"
+Far North Mobile"
+Robertson Cresc."
+Thursday,Tuesday"
+13:44:00,15:59:00"
+13:45:00,16:00:00"
+Bettyhill Library"
+Bettyhill library"
+Dunbeath Day Ctre"
+Harveston Cottage"
+Newlands of Forse"
+St Colms Quadrant"
+Bettyhill Car Park"
+Holly Tree Cottage"
+Kinbrace Bungalows"
+North Walls School"
+St Margaret's Hope"
+Strath Halladale 1"
+Strath Halladale 2"
+Strath Halladale 3"
+Strath Halladale 4"
+Farr Primary School"
+Keiss - house call 5"
+Wick, Wick, Highland"
+FREQ=WEEKLY;INTERVAL=3"
+FREQ=WEEKLY;INTERVAL=8"
+Brims, Longhope, Orkney"
+Helmsdale Farr Crescent"
+2026-01-07T00:00:00.000Z"
+2026-01-08T00:00:00.000Z"
+2026-01-12T00:00:00.000Z"
+2026-01-13T00:00:00.000Z"
+2026-01-15T00:00:00.000Z"
+2026-01-19T00:00:00.000Z"
+2026-01-20T00:00:00.000Z"
+2026-01-21T00:00:00.000Z"
+2026-01-22T00:00:00.000Z"
+2026-01-27T00:00:00.000Z"
+2026-02-11T00:00:00.000Z"
+2026-12-03T00:00:00.000Z"
+2026-12-09T00:00:00.000Z"
+2026-12-10T00:00:00.000Z"
+2026-12-14T00:00:00.000Z"
+2026-12-17T00:00:00.000Z"
+2026-12-21T00:00:00.000Z"
+2026-12-22T00:00:00.000Z"
+2026-12-23T00:00:00.000Z"
+HC 3, West Mey, Highland"
+Herston, Herston, Orkney"
+Reay 1, Reay 1, Highland"
+Reay 2, Reay 2, Highland"
+Dounby, Sandwick & Birsay"
+Far North Mobile - Tongue"
+school, Lybster, Highland"
+Cafe, Berriedale, Highland"
+Cemetery, Longhope, Orkney"
+B&B, Latheronwheel, Highland"
+Comm Box, Comm Box, Highland"
+Far North Mobile - Balnakiel"
+The Cross, Lybster, Highland" 
+Bettyhill, Bettyhill, Highland" 
+Burray, South Ronaldsay & Holm" 
+Custom House, Longhope, Orkney" 
+Dale Farm, Dale Farm, Highland" 
+Far North Mobile - Strathnaver" 
+Melvich 1, Melvich 1, Highland" 
+Melvich 2, Melvich 2, Highland" 
+Westfield, Westfield, Highland" 
+house call 2, Brough, Highland"!
+Brora Mobile - Watten - Halkirk"!
+Henrietta St, Halkirk, Highland"!
+Quatre Braes, Lybster, Highland"!
+Sandwick Hall, Sandwick, Orkney""
+ Armadale 1, Armadale 1, Highland""
+ Armadale 2, Armadale 2, Highland""
+ Leaburn, South Ronaldsay, Orkney""
+ Portskerra, Portskerra, Highland""
+ far end, Latheronwheel, Highland"$
+"Dunnet Hall, Dunnet Hall, Highland"$
+"Olad Brae, South Ronaldsay, Orkney"%
+#Marengo, St Margaret's Hope, Orkney"%
+#St Colms Quadrant, Longhope, Orkney"%
+#house call 4, Lower Gills, Highland"&
+$Brora Mobile - Dunbeath - Berriedale"&
+$Halkirk Shop, Halkirk Shop, Highland"&
+$Laidnagullen, Laidnagullen, Highland"&
+$North Walls School, Longhope, Orkney"&
+$Reay Primary, Reay Primary, Highland"&
+$Strathy East, Strathy East, Highland"'
+%Holly Tree Cottage, Halkirk, Highland"(
+&Strathy Point, Strathy Point, Highland"(
+&Trantlemoor 1, Trantlemoor 1, Highland"(
+&Trantlemoor 2, Trantlemoor 2, Highland"(
+&Trantlemoor 3, Trantlemoor 3, Highland"(
+&Trantlemoor 4, Trantlemoor 4, Highland"(
+&Watten school, Watten school, Highland")
+'Hope School, St Margaret's Hope, Orkney")
+'house call 1, Greenland Mains, Highland"*
+(Forsinard RSPB, Forsinard RSPB, Highland"*
+(Melvich School, Melvich School, Highland"*
+(Strathy West 1, Strathy West 1, Highland"*
+(Strathy West 2, Strathy West 2, Highland"*
+(Watten nursery, Watten nursery, Highland"*
+(house call 6, Robertson Cresc., Highland",
+*Badanloch Sheds, Badanloch Sheds, Highland",
+*Braeburn Court, St Margaret's Hope, Orkney",
+*Dunbeath school, Dunbeath school, Highland",
+*Keiss - house call 5, South View, Highland",
+*Strathy Point 1, Strathy Point 1, Highland",
+*Strathy Point 2, Strathy Point 2, Highland",
+*Strathy Point 3, Strathy Point 3, Highland".
+,Far North Mobile - Strathy, Melvich and Reay"0
+.Bettyhill Library, Bettyhill Library, Highland"0
+.Bettyhill library, Bettyhill library, Highland"0
+.Dunbeath Day Ctre, Dunbeath Day Ctre, Highland"0
+.Harveston Cottage, Harveston Cottage, Highland"0
+.Newlands of Forse, Newlands of Forse, Highland"1
+/Far North Mobile - Skerray, Borgie and Armadale"2
+0Bettyhill Car Park, Bettyhill Car Park, Highland"2
+0Kinbrace Bungalows, Kinbrace Bungalows, Highland"2
+0Strath Halladale 1, Strath Halladale 1, Highland"2
+0Strath Halladale 2, Strath Halladale 2, Highland"2
+0Strath Halladale 3, Strath Halladale 3, Highland"2
+0Strath Halladale 4, Strath Halladale 4, Highland"4
+2Farr Primary School, Farr Primary School, Highland"6
+4Far North Mobile - Greenland, Dunnet and Scarfskerry";
+9Brora Mobile - Lybster - Newlands of Fose - Latheronwheel"<
+:Helmsdale Farr Crescent, Helmsdale Farr Crescent, Highland"C
+AFar North Mobile - Strath Halladale, Reay and Bridge of Westfield"W
+UBrora Mobile - Badanloch sheds - Harveston Cottage - Forsinard - Kimbrace - Helmsdale"e
+chttps://orkneylibrary.org.uk/wp-content/uploads/2025/12/Mobile-Calendar-2026-Accessible-Version.pdf"q
+ohttps://www.highlifehighland.com/libraries/mobile-libraries/brora-mobile-library/brora-mobile-library-timetable"z
+xhttps://www.highlifehighland.com/libraries/mobile-libraries/far-north-mobile-library/farn-north-mobile-library-timetable"‘
+Far North Mobile - Balnakiel,Far North Mobile - Skerray, Borgie and Armadale,Far North Mobile - Strath Halladale, Reay and Bridge of Westfield"»
+¸Tue Dec 29 2026 09:00:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 09:00:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 09:00:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 09:00:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 09:00:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 09:00:00 GMT+0000 (Coordinated Universal Time),Tue Nov 30 2027 09:00:00 GMT+0000 (Coordinated Universal Time)"»
+¸Tue Dec 29 2026 10:40:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 10:40:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 10:40:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 10:40:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 10:40:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 10:40:00 GMT+0000 (Coordinated Universal Time),Tue Nov 30 2027 10:40:00 GMT+0000 (Coordinated Universal Time)"»
+¸Tue Dec 29 2026 11:45:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 11:45:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 11:45:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 11:45:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 11:45:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 11:45:00 GMT+0000 (Coordinated Universal Time),Tue Nov 30 2027 11:45:00 GMT+0000 (Coordinated Universal Time)"»
+¸Tue Dec 29 2026 13:15:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Tue Nov 30 2027 13:15:00 GMT+0000 (Coordinated Universal Time)"»
+¸Tue Dec 29 2026 14:15:00 GMT+0000 (Coordinated Universal Time),Tue Feb 23 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Tue Apr 20 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Tue Jun 15 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Tue Aug 10 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Tue Oct 05 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Tue Nov 30 2027 14:15:00 GMT+0000 (Coordinated Universal Time)"ü
+ùThu Feb 11 2027 10:20:00 GMT+0000 (Coordinated Universal Time),Thu Apr 08 2027 10:20:00 GMT+0000 (Coordinated Universal Time),Thu Jun 03 2027 10:20:00 GMT+0000 (Coordinated Universal Time),Thu Jul 29 2027 10:20:00 GMT+0000 (Coordinated Universal Time),Thu Sep 23 2027 10:20:00 GMT+0000 (Coordinated Universal Time),Thu Nov 18 2027 10:20:00 GMT+0000 (Coordinated Universal Time)"ü
+ùThu Feb 11 2027 11:15:00 GMT+0000 (Coordinated Universal Time),Thu Apr 08 2027 11:15:00 GMT+0000 (Coordinated Universal Time),Thu Jun 03 2027 11:15:00 GMT+0000 (Coordinated Universal Time),Thu Jul 29 2027 11:15:00 GMT+0000 (Coordinated Universal Time),Thu Sep 23 2027 11:15:00 GMT+0000 (Coordinated Universal Time),Thu Nov 18 2027 11:15:00 GMT+0000 (Coordinated Universal Time)"ü
+ùThu Feb 11 2027 11:35:00 GMT+0000 (Coordinated Universal Time),Thu Apr 08 2027 11:35:00 GMT+0000 (Coordinated Universal Time),Thu Jun 03 2027 11:35:00 GMT+0000 (Coordinated Universal Time),Thu Jul 29 2027 11:35:00 GMT+0000 (Coordinated Universal Time),Thu Sep 23 2027 11:35:00 GMT+0000 (Coordinated Universal Time),Thu Nov 18 2027 11:35:00 GMT+0000 (Coordinated Universal Time)"ü
+ùThu Feb 11 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Thu Apr 08 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Thu Jun 03 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Thu Jul 29 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Thu Sep 23 2027 12:00:00 GMT+0000 (Coordinated Universal Time),Thu Nov 18 2027 12:00:00 GMT+0000 (Coordinated Universal Time)"ü
+ùThu Feb 11 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Thu Apr 08 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Thu Jun 03 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Thu Jul 29 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Thu Sep 23 2027 13:15:00 GMT+0000 (Coordinated Universal Time),Thu Nov 18 2027 13:15:00 GMT+0000 (Coordinated Universal Time)"ü
+ùThu Feb 11 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Thu Apr 08 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Thu Jun 03 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Thu Jul 29 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Thu Sep 23 2027 14:15:00 GMT+0000 (Coordinated Universal Time),Thu Nov 18 2027 14:15:00 GMT+0000 (Coordinated Universal Time)"ü
+ùTue Feb 09 2027 11:30:00 GMT+0000 (Coordinated Universal Time),Tue Apr 06 2027 11:30:00 GMT+0000 (Coordinated Universal Time),Tue Jun 01 2027 11:30:00 GMT+0000 (Coordinated Universal Time),Tue Jul 27 2027 11:30:00 GMT+0000 (Coordinated Universal Time),Tue Sep 21 2027 11:30:00 GMT+0000 (Coordinated Universal Time),Tue Nov 16 2027 11:30:00 GMT+0000 (Coordinated Universal Time)"	Ùëİ/À"	!YÀRM@"	Ujö@GM@"	_{fI 	À"	!YÀneM@"	$ÑË(–KM@"	'kÔC4ZÀ"	'Â†§WRM@"	(
+ô‰<!M@"	+5{ À"	,·´GM@"	-Ïƒ»³6À"	3§Ëbb3À"	5AÔ} Ò
+À"	8ÛÜ˜°À"	:’ËHÿÀ"	>íğ×dEM@"	?ãÂ<M@"	@û‘"2lÀ"	BìL¡óM@"	F±ÜÒjH
+À"	F±ÜÒjdM@"	H§®|–M@"	I…±… 'M@"	P6å
+ïÀ"	R
+º½¤qÀ"	S³Z!À"	TW>ËóDM@"	]ÄwbÖOM@"	^c@özÀ"	^×/Ø›À"	`ºò9M@"	cœ¿	…DM@"	m9—âª"M@"	oØ¶(³-M@"	s¢]…”#M@"	v28J^iM@"	‡¢@ŸˆÀ"	„ğhãˆiM@"	‰«x#3À"	‰$zÅòÀ"	‰^F±Ü:M@"	@¼®GM@"	‘ò“jŸN	À"	“:M„QM@"	›sôLM@"	› ê> ©À"	œŠT[À"	¢—Q,·ôÀ"	¥ ÛKãÀ"	®ÓHKåAM@"	±ÜÒjH<M@"	·e¥Ié	À"	º÷pÉqgM@"	»òY÷À"	¼®_°¶
+À"	¼ËE|'fM@"	Á‹¾‚4ãÀ"	ÇF ^×M@"	ÇhUM0À"	É&pën
+À"	Îé	K¼À"	ÎÇµ¡bHM@"	ÏIï_M@"	ÔMÖ¨	À"	ÖVì/»À"	Ön»Ğ\CM@"	ÖsÒûÆM@"	İµ„|ĞóÀ"	æ–VCâÀ"	ëÅPN´kÀ"	ëÅPN´ËÀ"	íğ×dFM@"	ğ3.‰
+À"	ğ3.ÉÀ"	ñKı¼©8M@"	ñº~ÁnHM@"	ô7¡GM@" 2" 6" €" " ‚" ƒ" „" ˆ" Œ" " " " ‘" ”" –" ˜" ™" š" Ÿ"  " «" ¬" ®" ®" ¶-" ·" ·-" ¸" ¸" º-" ¼-" ¿" À" Å" È" Í-" Î-" Ö-" Ø" Ø-" Ù" Ú" Ú-" Û" Û-" Ü" İ" İ" Ş" Ş" ß" ß" à" â" ä-" ç" è" è-" é" ê" ë" ì" ì" í" ñ" ò" ó" õ" ö" ö" û" ı" ş" ÿI? ÆÿÂ£·‘	
+Ò¢†9Câ‰'ÛÍÄâú"	9wH> ÉÿÂ£·‘	&
+Ò’†LPâ‰ÛÏÄâú"	9wI? ºÿÂ£·‘	´
+Ò«ƒEJâ‰ÛÎÄ‚ø"	´9iG= ĞöÃ¢~	‹
+‹ş?@àì•ÚÆ…–"	”D: Ò	·Ã¢~	Î
+Î¸Zmäï(ÚÆ…–"	”E; ÔüÃ¢~	É
+É³WYâí‰ÚÆ…–"	”G= ÖöÃ¢~	È
+È²<?àì•ÚÆ…–"	”E: »	·Ã¢~	—
+—‹präï(ÚÆÚœ"	úşE: ½	·Ã¢~	˜
+˜Œsuäï(ÚÆÚœ"	úşE: ¾	·Ã¢~	¤
+¤—wyäï(ÚÆÚœ"	úşD: Â	·Ã¢~	×
+×¾.3äï(ÚÆ›ï"	tŠH= Ú‚Ã¢~	®
+®œfgãî–ÚÆì"		ĞE: Ú	·Ã¢~	®
+®œ*+äï(ÚÆì"		ĞF; Ü±Ã¢~	¿
+¿®79èğ“ÚÆì"		ĞF; İ±Ã¢~	À
+À¯;=èğ“ÚÆì"		ĞF; Ù±Ã¢~	§
+§šLNèğ“ÚÆ• "	Î	ÚF; Ş±Ã¢~	Á
+Á°>@èğ“ÚÆ˜¡"	œ
+ØF; à±Ã¢~	¸
+¸¦BCèğ“ÚÆ˜¡"	œ
+ØF; á±Ã¢~	¹
+¹§EIèğ“ÚÆ˜¡"	œ
+ØF; ©±Ã¢~	š
+šlmèğ“ÚÆñ’"	ôŞF; Ê±Ã¢~	
+ƒVXèğ“ÚÆæÖ"	ÂF; Ë±Ã¢~	
+„oqèğ“ÚÆæÖ"	ÂF; Í±Ã¢~	¶
+¶¥ekèğ“ÚÆæÖ"	ÂF; Ï
+ÂÃ¢~	Ó
+ÓºCHæé‰ÚÆàå"	ÀäF; Ñ
+ÂÃ¢~	Ô
+Ô»JMæé‰ÚÆàå"	ÀäF; Ó
+ÂÃ¢~	Õ
+Õ¼NSæé‰ÚÆàå"	ÀäF; Õ
+ÂÃ¢~	Ö
+Ö½VXæé‰ÚÆàå"	ÀäF; ¥
+ÂÃ¢~	¯
+¯37æé‰ÚÆûó"	ÂÈF; ¦
+ÂÃ¢~	°
+°8;æé‰ÚÆûó"	ÂÈF; §
+ÂÃ¢~	±
+±Ÿ<=æé‰ÚÆûó"	ÂÈF; ¨
+ÂÃ¢~	²
+² >Bæé‰ÚÆûó"	ÂÈD9 ±±Ã¢~	
+ótvèğ“ÚÆîş"	ÌœD9 ²±Ã¢~	
+ôxzèğ“ÚÆîş"	ÌœF; ³
+ÂÃ¢~	¦
+¦™\_æé‰ÚÆîş"	ÌœF; ®
+ÂÃ¢~	”
+”…ceæé‰ÚÆ„Ş"	¢ÒF; ÃÃ  ¢~	»
+»ª3;ßë‰ÚÅõ"	è¬/F; âÃ  ¢~	Ë
+Ëµ<?ßë‰ÚÅõ"	è¬/F; ÄÃ  ¢~	µ
+µ¤BHßë‰ÚÅÔö"	Ìğ'F; ´Ã  ¢~	Ğ
+Ğ¹bfßë‰ÚÅùÜ"	Î¨0F; åÃ  ¢~	İ
+İÁmsßë‰ÚÅßç"	èÒ<H= ¼‡Â£·‘	
+‡Ü‚p{ç(ÛÌÄ”Œ"	„.°H= ¿‡Â£·‘	|
+‡ù‚emç(ÛËÄ”Œ"	„.°I> À‡Â£·‘	¡
+‡€‚N]ç(ÛÊÄ”Œ"	„.°I> Ì‡Â£·‘	Ñ
+‡˜‚+9ç('ÛÈÄ”Œ"	„.°I> Û‡Â£·‘	Í
+‡“‚>Jç(ÛÉÄ”Œ"	„.°H= ê¿Ã¢~	©
+†?BŞê“'ÚÆ‹Û"	†(øH= ã¿Ã¢~	
+Šñ€EJŞê“'ÚÆˆÕ"	Ì,–F; ¸¿Ã¢~	
+8<Şê“ÚÆáğ"	¶'ÔF; ß‡  ¢~	¢
+¢–bfåğ“ÚÅŠ†"	ô ”E: æ‡  ¢~	£
+ˆOPåğ“ÚÅŠ†"	ô ”E: è‡  ¢~	Ï
+›RUåğ“ÚÅŠ†"	ô ”F; µ‡  ¢~	Œ
+ŒGMåğ“ÚÅı"	¬!øH= é¿Ã¢~	¨
+½£03Şê“'ÚÆÙ"	†)ÈF; ¬‡  ¢~	º
+º¨6Aåğ“ÚÅ‡"	Ğ)şF; ­‡  ¢~	³
+³¡-5åğ“ÚÅ‡"	Ğ)şG= ÅÿÂ£·‘	
+ò„V]â‰ÛĞÄƒ‰"	¤7>H= ë¿Ã¢~	ª
+Ÿ”"NVŞê“'ÚÆÿ€"	„0ÀI> ØõÂ£·‘	­
+ˆŠ…JVá(ÛÓÄØ"	Ø8ğF; ÇÿÂ£·‘	$
+¾pyâ‰ÛÒÄòé"	Ú9ÈG< ÎÿÂ£·‘	
+¾‘emâ‰ÛÑÄòé"	Ú9ÈH= °¿Ã¢~	Ø
+›­!Z]Şê“'ÚÆüä"	Š2äH= ¤¿Ã¢~	«
+Ä© ^`Şê“'ÚÆ×ô"	â1°D9 ÈÀ  ¢~	
+¬údiãîÚÅ™÷"	Ü%Ş.D9 ÁÀ  ¢~	)
+¬jnãîÚÅ™÷"	Ü%Ş.E: ×À  ¢~	Ì
+Ì¶Q[ãîÚÅèë"	¾*ª,D9 «À  ¢~	¥
+%‰FNãîÚÅèë"	¾*ª,C8 ¹À  ¢~	
+%÷4DãîÚÅèë"	¾*ª,D9 çÀ  ¢~	’
+%ı/2ãîÚÅèë"	¾*ª,E: ·•  ¢~	¼
+¼¬,1äï(ÚÅí"	ğ# 1D9 ä•  ¢~	
+™øKTäï(ÚÅİ“"	– ü6E: ª•  ¢~	}
+}û#ahäï(ÚÅãê"	Ş ê6E: ¶•  ¢~	Ê
+Ê´:Häï(ÚÅš—"	€$¦1G< ¯œÇÃ¢~	
+ÙÆÇâïÅÚÆ‘Ÿ"	¤3¸ 0x
+trips(€ idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+B&B"
+Cafe"
+HC 3"
+Wick"
+Reay 1"	
+Herston"	
+Leaburn"	
+Marengo"
+
+Borgie 3"
+
+Comm Box"
+
+Skerry 1"
+	Bettyhill"
+	Dale Farm"
+	Melvich 1"
+	Melvich 2"
+	Olad Brae"
+	Rhitongue"
+	Westfield"
+
+Armadale 1"
+
+Portskerra"
+Dunnet Hall"
+Hope School"
+Henrietta St"
+Laidnagullen"
+Reay Primary"
+Strathy East"
+house call 1"
+house call 2"
+house call 4"
+house call 6"
+Burray School"
+Strathnaver 6"
+Strathy Point"
+Trantlemoor 4"
+Braeburn Court"
+Forsinard RSPB"
+Melvich School"
+Station Square"
+Strathy West 2"
+Watten nursery"
+Dunbeath school"
+Strathy Point 2"
+Strathy Point 3"
+Bettyhill library"
+Dunbeath Day Ctre"
+Harveston Cottage"
+Newlands of Forse"
+Bettyhill Car Park"
+Kinbrace Bungalows"
+Strath Halladale 1"
+Strath Halladale 4"
+Farr Primary School"
+Keiss - house call 5"
+Tongue Primary School"
+Helmsdale Farr Crescent" " " -" €" " ‚’" „" †" †—" ‡" ‡3" ‡U" ˆ" ˆ" ‹" Œ" Œ!" " !" ]" " " " ‘" ”" •¤" –" —" ˜" ˜" ™" ™!" š" š" š" š!" ›" ›" ›¹" œ" " Ÿ" Ÿ" Ÿ!"  " ¡!" £" ¤I" ¤Ù" ¥" ¨" ©" ª" ª" ª" «" «" ¬" ¬" ­" ®" ¯" ±" ²0" µ" µ5" ¶
+" ¶-" ·" ¸" ¸2" ¸€" ¹-" º" ¼" ½	" ¿" ¿™" À" Á" Ã" Ã" Ä" ÄV" Å" Æ%" Æn" È" Ê" ÊM" Ë" Ë" Ë" Ì" Í
+" Í" Í-" Î-" Î>" Ò" Ò" ÔY" Õ" Õ" Õ/" Ö-" Ø" Ø" Ø" Ø-" Ù" Ú" Ú" Ú!" Û" Û" Û-" Ü" İ" Ş" Ş" Ş!" ß" ß" ß" ß" à" â" â" â" âb" å" æ" ç" ç-" è" è" ê
+" ê" ë
+" ë" ì
+" í" î" ğ" ğM" ñ" ò" ò1" ó" ô‘" õ" õ" õ
+" õ" õ" ö	" ö" ÷†" ÷À" ø¿" ù" ú" û" ü7" üœ" ı" ı" ı" ş
+" ş" ÿ" ÿ Gz"¤†8"		´9i	 Z˜z"‘7"		9y
+I d¤—}’"2	9y² 	 HY 
+- #	I	9 b ½%?©""	¬9ÄrtyE	2W	q E
+++ I˜vu"	Ú9ŸB,	  
+i j…3ƒ
+Üy"R	rŠ²
+'  
+
+($
+  64U /R Ğ¾¯/›"9	ŸîÊ0V 	3#	#
+	'			 	µ µ¿ …3<t"		ğÚ @
+ " 
+  2
+Ci($
+	 		 	
+	  1!5	
+Œ Â¯/{Šˆ"t	”º
+* 2 .$
+   	 	
+   #%	 H À­a^i"2	”² 
+
+($
+  64U /Q ÆÙ5³+PÓ"9	ŸîÊ0V 	3#	#
+	'			 	Ì ®»¿ Öw"³	Ÿ°(²	&7'!%
+)%$!	&? # +	# !/ I W	!1) ))	3#	#
+	'		 4 $2
+   	 	
+  
+
+
+
+	#j'D	1 	!	? R ·Á)Ã*Ÿ"9		ğÊ @
+ " 
+&0& 	O ²¼¥Aš"7	Â	ĞÂ0	*ZL (
+Ó Ç|O]¨"¼	øúº	H	
+
+#j'D	 
+
+	,VL ("
+
+(>
+ M$	 0" XD8.  8fŠ8D`^H B
+
+  41–%(7F+H%$+9
+#,P "<DHp2:4L4b $:*¤p@(´ˆ.,\&0l(F,4&@Lf,r>>T0X<2"z 0@8 ºÅ&¼K" 	 
+Øj =%/	  ( hD§•R"	ôŞ2$(- Cª$D;k"	ÂJ	#'— ¢´2YÕ€"	¾æâM 59%		 '5=	 ))(	 0" 4"@8. 
+j @§Tœâ"S	Â².> M$	 0" 4"@8. 
+E lYNfØ"0	Ìœ¢	 8fŠ8
+>f^H B ª ŞNO×_"“	¢Òš  2/	’#(7F+H%$+9
+#,P "<DHp2:4L4b $:*¤p@(´ˆ.,\&0l(F,4&@Lf,r>>T0X<2"z 0@5 Ñ=!¬1°["	¼Êb *	
+ [	3	GS n#`0JÏ"=	Îğ'ÚT&
+&#6	: &L> 6l>:
+;@	,!X	x ‰É-#Í¶"_	è¬/â^"4 L " (:
+:((0	
+7
++<?	9=k5 =K %
+9$5%	%7¹ ±`0Ò6g®"¡	Ö¬0ê$82&"0"$  : *
+ 
+
+N
+*2"..
+
+$,",,.Fh(&@2$ X  T $	0@$- Xsáme"	¶'ÔJ,KM	 N ”áÊÈ"5	†(ø²   PL
+ˆ/.6. :	 "9A ‹ÊãÛW")	Ò,”Š?zX"':
+"T@ _ “ßs¹p"H	†)Æ‚‰/QZ-)
+4&Q%#	/e, , LcÔË>"	¬!ø:#ó
+;-O'•R ÚM'cE"<	Ğ)şÒ	,Ey!
+S/'EWgˆ3';$!- )#}J V—«x\"4	¤7>º
+
+
+J$
+ V-RN –ãQ4„‚"i	„0ÀŠ
+
+,$ 6./*bV2@-
+ D0
++ F4 N &.&9~V#3'&+ ¡Q4:ÂÎ"	Š2ä:-0	I H¸.£ ™İ"1	¾*ª,ªA>
+)iDIB#)	9 àÌF	r‡""	– ü6r
+	 	 	 s So,ÌB"]	€$¦1Ú3 4 ,1
+$
+2#	
+
+  	
+ Uq(o,¦9"
+	ğ# 1· Ä³+O~Œ"Ÿ	”Ê
+* 2 .$
+   	 	
+  
+ 
+
+	#j'D	 	*^
+D(
+$.> M$	 0" XD8.  8fŠ8D`^H .
+ 
+  41–%(7F+H%$+9
+#,P "<DHp2:4L4b $:*¤p@(´ˆ.,\&0l(F,4&@Lf,r>>T0X<2"z 0@
