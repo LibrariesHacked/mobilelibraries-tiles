@@ -1,0 +1,716 @@
+ Äx
+stops(Ä id	route_idsroute_names
+mobile_idsmobile_nameslocal_authority_idlocal_authority_namelocal_authority_colourlocal_authority_codename	communityaddressarrival_timesdeparture_timesroute_start	route_end
+route_daystyperoute_frequencies	timetable	longitudelatitudepostcode
+exceptions"
+7"
+9"
+28"
+29"
+341"
+344"
+345"
+348"
+350"
+351"
+353"
+354"
+356"
+358"
+Nedd"
+Peir"
+Smoo"
+Croft"
+Lodge"
+Achins"
+Droman"
+Elphin"
+Laid 1"
+Laid 2"
+Laid 3"
+Laid 4"
+Monday"
+Public"
+Raffin"
+Tongue"	
+#695599"	
+350,353"	
+Central"	
+Drumbeg"	
+Durness"	
+Glackin"	
+Kylesku"	
+Melness"	
+Midtown"	
+Pottery"	
+Sheilig"	
+Tuesday"
+
+08:25:00"
+
+09:10:00"
+
+09:15:00"
+
+09:30:00"
+
+09:44:00"
+
+09:45:00"
+
+09:50:00"
+
+09:55:00"
+
+10:00:00"
+
+10:10:00"
+
+10:11:00"
+
+10:15:00"
+
+10:25:00"
+
+10:30:00"
+
+10:35:00"
+
+10:40:00"
+
+10:45:00"
+
+10:50:00"
+
+10:55:00"
+
+10:58:00"
+
+11:00:00"
+
+11:05:00"
+
+11:10:00"
+
+11:12:00"
+
+11:15:00"
+
+11:20:00"
+
+11:25:00"
+
+11:30:00"
+
+11:35:00"
+
+11:40:00"
+
+11:45:00"
+
+11:48:00"
+
+11:50:00"
+
+11:55:00"
+
+11:57:00"
+
+12:00:00"
+
+12:05:00"
+
+12:10:00"
+
+12:15:00"
+
+12:20:00"
+
+12:30:00"
+
+12:40:00"
+
+12:45:00"
+
+12:49:00"
+
+12:50:00"
+
+12:52:00"
+
+13:00:00"
+
+13:02:00"
+
+13:05:00"
+
+13:10:00"
+
+13:15:00"
+
+13:20:00"
+
+13:30:00"
+
+13:38:00"
+
+13:45:00"
+
+13:50:00"
+
+14:00:00"
+
+14:05:00"
+
+14:15:00"
+
+14:20:00"
+
+14:30:00"
+
+14:35:00"
+
+14:40:00"
+
+14:45:00"
+
+14:50:00"
+
+14:52:00"
+
+15:00:00"
+
+15:05:00"
+
+15:07:00"
+
+15:15:00"
+
+15:20:00"
+
+15:25:00"
+
+15:30:00"
+
+15:40:00"
+
+15:50:00"
+
+16:00:00"
+
+16:05:00"
+
+16:15:00"
+
+16:16:00"
+
+16:20:00"
+
+16:40:00"
+
+16:45:00"
+
+16:50:00"
+
+17:00:00"
+
+17:05:00"
+
+17:20:00"
+
+17:30:00"
+
+17:45:00"
+
+17:50:00"
+
+18:20:00"
+
+18:30:00"
+
+Badnaban"
+
+Borgie 1"
+
+Borgie 2"
+
+Borgie 3"
+
+Flossies"
+
+Highland"
+
+IV27 4JQ"
+
+IV27 4YR"
+
+Post Box"
+
+Skerry 1"
+
+Skerry 2"
+
+Thursday"
+	Bettyhill"
+	Clachtoll"
+	Clashmore"
+	Cnoc Glas"
+	Crask Inn"
+	Inverpark"
+	Lochinver"
+	Resallach"
+	Rhiconich"
+	Rhitongue"
+	S12000017"
+	Skinnet 1"
+	Skinnet 2"
+	Skinnet 3"
+	Talmine 1"
+	Talmine 2"
+	Wednesday"
+
+2026-04-06"
+
+2026-04-07"
+
+2026-05-04"
+
+Achmelvich"
+
+Braetongue"
+
+Manse Road"
+Achnacarnin"
+Balchladich"
+Clashnessie"
+Ferry House"
+Brora Mobile"
+Culkein Stoer"
+Kinlochbervie"
+Stoer Lochend"
+Strathnaver 1"
+Strathnaver 2"
+Strathnaver 3"
+Strathnaver 4"
+Strathnaver 5"
+Strathnaver 6"
+West Shinness"
+Oldshoremore 1"
+Oldshoremore 2"
+Scourie School"
+Culkein Drumbeg"
+Scourie Village"
+Clachtoll No 134"
+Far North Mobile"
+Inverkirkaig Bay"
+Ledmore Junction"
+12:00:00,16:35:00"
+14:00:00,16:36:00"
+Balnakiel Village"
+Bettyhill Library"
+Bettyhill library"
+Lochinver Schools"
+Stoer Church Road"
+Upper W. Shinness"
+Wagon Cattle Grid"
+Bettyhill Car Park"
+Thursday,Wednesday"
+Altnacealgach Motel"
+Eddrachillies Hotel"
+Farr Primary School"
+Kinlochbervie Docks"
+Durness Village Hall"
+Inverkirkaig Cottage"
+Kinlochbervie garage"
+Lochinver- Kirk Road"
+Smoo, Smoo, Highland"
+Tongue Primary School"
+Durness Primary School"
+FREQ=WEEKLY;INTERVAL=3"
+Scourie Primary School"
+After Beach Cattle Grid"
+Peir, Kylesku, Highland"
+2026-01-05T00:00:00.000Z"
+2026-01-06T00:00:00.000Z"
+2026-01-07T00:00:00.000Z"
+2026-01-12T00:00:00.000Z"
+2026-01-13T00:00:00.000Z"
+2026-01-14T00:00:00.000Z"
+2026-01-15T00:00:00.000Z"
+2026-01-19T00:00:00.000Z"
+2026-01-20T00:00:00.000Z"
+2026-12-07T00:00:00.000Z"
+2026-12-08T00:00:00.000Z"
+2026-12-09T00:00:00.000Z"
+2026-12-14T00:00:00.000Z"
+2026-12-15T00:00:00.000Z"
+2026-12-16T00:00:00.000Z"
+2026-12-17T00:00:00.000Z"
+2026-12-21T00:00:00.000Z"
+2026-12-22T00:00:00.000Z"
+Achins, Achins, Highland"
+Droman, Droman, Highland"
+Laid 1, Laid 1, Highland"
+Laid 2, Laid 2, Highland"
+Laid 3, Laid 3, Highland"
+Laid 4, Laid 4, Highland"
+Post Box, Nedd, Highland"
+Raffin, Raffin, Highland"
+Tongue, Tongue, Highland"
+Far North Mobile - Tongue"
+08:59:00,09:29:00,16:00:00"
+09:00:00,09:30:00,16:15:00"
+Durness, Durness, Highland"
+Far North Mobile - Durness"
+Melness, Melness, Highland"
+Midtown, Midtown, Highland"
+Sheilig, Sheilig, Highland"
+Resallach, Elphin, Highland"
+Badnaban, Badnaban, Highland"
+Borgie 1, Borgie 1, Highland"
+Borgie 2, Borgie 2, Highland"
+Borgie 3, Borgie 3, Highland"
+Central, Clachtoll, Highland"
+Cnoc Glas, Drumbeg, Highland"
+Far North Mobile - Balnakiel"
+Kinlochbervie Medical Centre"
+Kinlochbervie Primary School"
+Lochinver Church of Scotland"
+Pottery, Lochinver, Highland"
+Skerry 1, Skerry 1, Highland"
+Skerry 2, Skerry 2, Highland"
+Flossies, Clachtoll, Highland" 
+7, Upper W. Shinness, Highland" 
+9, Upper W. Shinness, Highland" 
+Bettyhill, Bettyhill, Highland" 
+Clashmore, Clashmore, Highland" 
+Crask Inn, Crask Inn, Highland" 
+Croft, West Shinness, Highland" 
+Far North Mobile - Strathnaver" 
+Ferry House, Kylesku, Highland" 
+Glackin, Balchladich, Highland" 
+Inverpark, Lochinver, Highland" 
+Lodge, West Shinness, Highland" 
+Rhiconich, Rhiconich, Highland" 
+Rhitongue, Rhitongue, Highland" 
+Skinnet 1, Skinnet 1, Highland" 
+Skinnet 2, Skinnet 2, Highland" 
+Skinnet 3, Skinnet 3, Highland" 
+Talmine 1, Talmine 1, Highland" 
+Talmine 2, Talmine 2, Highland"!
+Post Box, Clashnessie, Highland""
+ Achmelvich, Achmelvich, Highland""
+ Braetongue, Braetongue, Highland""
+ Far North Mobile - Kinlochbervie""
+ Manse Road, Manse Road, Highland"$
+"Achnacarnin, Achnacarnin, Highland"(
+&Culkein Stoer, Culkein Stoer, Highland"(
+&Kinlochbervie, Kinlochbervie, Highland"(
+&Stoer Lochend, Stoer Lochend, Highland"(
+&Strathnaver 1, Strathnaver 1, Highland"(
+&Strathnaver 2, Strathnaver 2, Highland"(
+&Strathnaver 3, Strathnaver 3, Highland"(
+&Strathnaver 4, Strathnaver 4, Highland"(
+&Strathnaver 5, Strathnaver 5, Highland"(
+&Strathnaver 6, Strathnaver 6, Highland"*
+(Oldshoremore 1, Oldshoremore 1, Highland"*
+(Oldshoremore 2, Oldshoremore 2, Highland"*
+(Scourie School, Scourie School, Highland"*
+(Wagon Cattle Grid, Balchladich, Highland",
+*Culkein Drumbeg, Culkein Drumbeg, Highland",
+*Scourie Village, Scourie Village, Highland".
+,Clachtoll No 134, Clachtoll No 134, Highland".
+,Inverkirkaig Bay, Inverkirkaig Bay, Highland".
+,Ledmore Junction, Ledmore Junction, Highland"0
+.After Beach Cattle Grid, Balchladich, Highland"0
+.Balnakiel Village, Balnakiel Village, Highland"0
+.Bettyhill Library, Bettyhill Library, Highland"0
+.Bettyhill library, Bettyhill library, Highland"0
+.Lochinver Schools, Lochinver Schools, Highland"0
+.Stoer Church Road, Stoer Church Road, Highland"1
+/Far North Mobile - Skerray, Borgie and Armadale"2
+0Bettyhill Car Park, Bettyhill Car Park, Highland"4
+2Altnacealgach Motel, Altnacealgach Motel, Highland"4
+2Eddrachillies Hotel, Eddrachillies Hotel, Highland"4
+2Farr Primary School, Farr Primary School, Highland"4
+2Kinlochbervie Docks, Kinlochbervie Docks, Highland"6
+4Durness Village Hall, Durness Village Hall, Highland"6
+4Inverkirkaig Cottage, Inverkirkaig Cottage, Highland"6
+4Kinlochbervie garage, Kinlochbervie garage, Highland"6
+4Lochinver- Kirk Road, Lochinver- Kirk Road, Highland"8
+6Tongue Primary School, Tongue Primary School, Highland"9
+7Beside War Memorial / Near Spar (Schools Holidays Only)":
+8Durness Primary School, Durness Primary School, Highland":
+8Scourie Primary School, Scourie Primary School, Highland"?
+=Far North Mobile - Balnakiel,Far North Mobile - Kinlochbervie"F
+DKinlochbervie Medical Centre, Kinlochbervie Medical Centre, Highland"F
+DKinlochbervie Primary School, Kinlochbervie Primary School, Highland"F
+DLochinver Church of Scotland, Lochinver Church of Scotland, Highland"H
+FBrora Mobile - Colaboll - Overscaig - Wester Shinness - Upper Shinness"O
+MBrora Mobile - Rosehall - Oykel - Benmore - Elphin - Lochinver - Inverkirkaig"T
+RBrora Mobile - Kylesku - Eddrachillies Hotel - Scourie - Rogart - Golspie Old Mill"o
+mBrora Mobile - Lochinver schools - Achmelvich - Clachtoll - Stoer - Balcladich - Clashnessie - Drumbeg - Nedd"q
+ohttps://www.highlifehighland.com/libraries/mobile-libraries/brora-mobile-library/brora-mobile-library-timetable"z
+xhttps://www.highlifehighland.com/libraries/mobile-libraries/far-north-mobile-library/farn-north-mobile-library-timetable"|
+zBeside War Memorial / Near Spar (Schools Holidays Only), Beside War Memorial / Near Spar (Schools Holidays Only), Highland"	ÔrﬂÈ¿"	ì©ÇQM@"	;SËºf¿"	X9¥»>M@"	õèk£¿"	œ†°6M@"	i©º=M@"	=~o”ˇ¿"	#-ï∑#º¿"	$¥Â\äM@"	%;6Ò:M@"	&6◊ÜJ¿"	'1¨>M@"	*oG8-HM@"	*å-9M@"	+ˆó›ì?M@"	-	PSÀ6¿"	/˙
+“åM@"	1|DLâ,M@"	1ŒﬂÑBDM@"	2ZGUD¿"	8gDioM@"	9
+p¿"	:]õÔ¿"	;‰f∏ü¿"	>¿x=M@"	>ñ>tA=M@"	@˚ë"2å¿"	C9—ÆBM@"	D4∫ÉÿM@"	FÎ®jÇM@"	JA∑ó4&¿"	M-[ÎãM@"	MÑOØ4¿"	R
+∫Ω§M@"	R—ËBM@"	S"â^F¿"	TW>ÀÛDM@"	TåÛ7° M@"	Vºëy‰¿"	]ßëñ M@"	^¢zk`´¿"	`´ã√M@"	cAJX¿"	d˘ÉÅM@"	fIÄöZˆ¿"	fNó≈ƒÊ¿"	tÍ gyﬁ¿"	v¶–yç˝¿"	}–≥Yıπ¿"	Å≈è1M@"	á˛	.V4¿"	â$z≈:M@"	ãâÕ«µIM@"	ôÅ ¯˜M@"	ùFZ*oÁ¿"	•†€K„¿"	®„1ï—¿"	©0∂‰<M@"	™HÖ±ÖM@"	∂π1=a©¿"	πS:XˇGM@"	æje¬/ı¿"	æŸÊ∆ÙM@"	ø∑Èœ~$¿"	¿Ïû<,T¿"	¡ê’≠û≥¿"	≈Ê„⁄P¿"	…´s»M@"	Ã∞èNù¿"	ÕÃÃÃÃHM@"	Œ67¶',M@"	Œ™œ’V¿"	”MbXY¿"	‘`ÜèHM@"	÷nª–\CM@"	€˘~jº¿"	›$Åï„¿"	ﬁ´V&¸BM@"	ﬂOçónÚ¿"	„•õƒ  M@"	‰˜6˝Ÿ?M@"	Èbg
+˝¿"	Î≈PN¥À¿"	Ì*§¸§Z¿"	Ów(
+Ù)M@"	Ò.ÒùDM@"	Ù‡Ó¨›∂¿"	ˆÛÂ•¿"	˜X˙–-M@"	˝Ÿèëa¿"	˛}∆ÖÅ¿" 2" Ç" Ñ" Ü" Ü" á" â" ä" ä" å" å" ç" ç" è" è" ì" î" ï" ï" ñ" ô" ú" ú" ù" û" ü" °" °" ¢" £" §" •" ¶" ≤" ≤" ≥" ≥" ≥" ¥" ¥" ¥" µ" ∂" π" π" ∫" ø" ¿" ¿" ¡" ¡" ¬" ¬" √" √" ≈" ∆" «" «" Ã" ”" ’" ’" ◊" ◊" ÿ" ‹" ›" ›" ﬁ" ﬂ" ‡" ·" ‚" „" ‰" Â" Ê" Ê" Á" Ë" Í" Ô" " Ú" Û" ˘" ˙" ˇE: —
+°Ω±äõ	
+Ì67ﬂË°÷”Î·"	ºﬁE: ›
+°Ω±äõ	(
+(¸9;ﬂË°÷”Î·"	ºﬁG< Ö
+°Ω±äõ	∑
+∑≠>@ﬂË°÷”‡Ô"	ê®G< Ü
+°Ω±äõ	∏
+∏ÆBEﬂË°÷”‡Ô"	ê®G< –
+°Ω±äõ	Ü
+ÜÃ^bﬂË°÷”ïﬂ"	ÍÚG< Ì
+°Ω±äõ	ß
+ß¢cdﬂË°÷”ïﬂ"	ÍÚG< Ã
+°Ω±äõ	Æ
+Æ•23ﬂË°÷”àâ"	êÇG< Õ
+°Ω±äõ	Œ
+Œ¡grﬂË°÷”àâ"	êÇG< Œ
+°Ω±äõ	—
+—ƒefﬂË°÷”àâ"	êÇG< œ
+°Ω±äõ	Ö
+ÖÀMRﬂË°÷”àâ"	êÇD9 ¡—¨±äõ	
+Ûil€‰)÷“∞ˇ"	™‘2I> µ—¨±äõ	ì
+ìèã[]€‰)÷“◊î"	¿ö3F; ¬—¨±äõ	®
+®£ac€‰)÷“û˜"	åﬁ2F; »—¨±äõ	≠
+≠§^`€‰)÷“û˜"	åﬁ2F; ∑—¨±äõ	ç
+™ûty€‰)÷“ÈÍ"	Ü»3F; ≈—¨±äõ	ÿ
+©∂pr€‰)÷“Øﬁ"	ﬁî4E: Ô—¨±äõ	#
+©îmo€‰)÷“Øﬁ"	ﬁî4F; Ω—¨±äõ	»
+©∞rs€‰)÷“Øﬁ"	ﬁî4F; Ú—¨±äõ	Ø
+Ø¶VX€‰)÷“©ã"	Ñú5F; Ò—¨±äõ	∆
+∆ªPT€‰)÷“ÄÚ"	í®5E: ≤—¨±äõ	 
+íÇEH€‰)÷“ñê"	™ö6F; ≥—¨±äõ	º
+º≥:<€‰)÷“ñê"	™ö6F; È—¨±äõ	â
+íã>D€‰)÷“ñê"	™ö6F; ¿—¨±äõ	•
+•ü04€‰)÷“ÂÊ"	–ö8G< ÷–¨±äõ	π
+πØ@E‹Â°÷“ÌÆ"	∞¨(G< Ÿ–¨±äõ	ª
+ª≤MT‹Â°÷“ÌÆ"	∞¨(G< ”–¨±äõ	◊
+◊…>@‹Â°÷“Ÿú"	òˆ(G< ‹–¨±äõ	Ã
+Ãø7:‹Â°÷“™"	ú∂*I> …	˘Ω±äõ	ô
+ôówxﬁÁ)£÷”§⁄"	ÜÙ!I> … Ω±äõ	ô
+ôóˆ˜ﬂÈ ÷”§⁄"	ÜÙ!F; ∆—¨±äõ	∫
+∫±z€‰)÷“Ñ•"	»à1G< ∏—¨±äõ	î
+!ÉÄÅ€‰)÷“éá"	êÿ1G< π—¨±äõ	ç
+ÚÇÉ€‰)÷“óÒ"	º™2F; Û—¨±äõ	«
+«‘+-€‰)÷“ÇÅ"	¿ 9F; Ïœ¨±äõ	Ö
+Ö˛su⁄„÷“˘÷"	¶Ü;D9 æœ¨±äõ	
+Ïw{⁄„÷“¸„"	ÆÊ;F; ∫œ¨±äõ	æ
+æ¥~⁄„÷“¸„"	ÆÊ;F; ºœ¨±äõ	–
+–√|}⁄„÷“¸„"	ÆÊ;F; øœ¨±äõ	ñ
+óïdi⁄„÷“ìô"	∆à:H= ‚œ¨±äõ	á
+áÕÅÑ⁄„÷“ìô"	∆à:F; ‰œ¨±äõ	“
+“≈jq⁄„÷“ìô"	∆à:F; Ê—¨±äõ	≈
+≈∫*,€‰)÷“ìô"	∆à:E: ªœ¨±äõ	'
+óàbd⁄„÷“ìô"	∆à:F; Ë–¨±äõ	´
+$ì25‹Â°÷“°˚"	¬‹0E: â–¨±äõ	
+$Ÿ-1‹Â°÷“°˚"	¬‹0G< ÓÑΩ±äõ	¬
+¬∑-2‡Èê÷”òä"	Ü'ÏG< “	˘Ω±äõ	"
+"¯Z[ﬁÁ)£÷”Öõ"	¯'∫I> ‘	˘Ω±äõ	’
+’»\`ﬁÁ)£÷”ßü"	˙'–I> ◊	˘Ω±äõ	œ
+œ¬brﬁÁ)£÷”’‚"	Ë(G< Î	˘Ω±äõ	
+”SVﬁÁ)£÷”Éí"	¯(ÄG< ’	˘Ω±äõ	
+Ó:<ﬁÁ)£÷”åÿ"	ˆ(§G< ÿ	˘Ω±äõ	
+Ô>?ﬁÁ)£÷”åÿ"	ˆ(§G< ⁄	˘Ω±äõ	
+@CﬁÁ)£÷”åÿ"	ˆ(§G< €	˘Ω±äõ	
+ÒDFﬁÁ)£÷”åÿ"	ˆ(§I> ÉıΩ±äõ	ü
+üúsu›Ê¢÷”ÜË"	®6∆I> ÑıΩ±äõ	†
+†ùvw›Ê¢÷”ÜË"	®6∆G< ıΩ±äõ	%
+%˙pr›Ê¢÷”¨£"	∫6∂I> „ıΩ±äõ	ú
+úôhj›Ê¢÷”¨£"	∫6∂I> ÂıΩ±äõ	ù
+ùökm›Ê¢÷”¨£"	∫6∂I> ÁıΩ±äõ	û
+ûõno›Ê¢÷”¨£"	∫6∂J? ııΩ±äõ	&
+&˚åeg›Ê¢÷”›¯"	ú6ÜI>  ıΩ±äõ	ö
+öòBD›Ê¢÷”ö¶"	Ã7∆I> áıΩ±äõ	
+Ù¿¡›Ê¢÷”˛è"	¸6»G< á	˘Ω±äõ	
+Ù./ﬁÁ)£÷”˛è"	¸6»G< àÑΩ±äõ	‘
+‘∆BH‡Èê÷”ë€"	Ü7¥I> ÇıΩ±äõ	¶
+¶†GJ›Ê¢÷”≠Ó"	ö7ºF; ﬂºΩ±äõ	é
+éâ78‚Î)÷”ˆ´"	û<®F; ˛ºΩ±äõ	Ü
+ÜˇGH‚Î)÷”Ù‰"	<ﬁF; ÄºΩ±äõ	á
+áÄJK‚Î)÷”Ù‰"	<ﬁF; ÅºΩ±äõ	à
+àÅNO‚Î)÷”Ù‰"	<ﬁF; ·ºΩ±äõ	è
+èä9E‚Î)÷”Ù‰"	<ﬁI> ÙıΩ±äõ	ë
+ëé:;›Ê¢÷”ç†"	Ó?îF; ˆºΩ±äõ	…
+…ΩQb‚Î)÷”ç†"	Ó?îG< ˜ÑΩ±äõ	ƒ
+ƒπNP‡Èê÷”ç†"	Ó?îI> ¯ıΩ±äõ	√
+√∏7:›Ê¢÷”ç†"	Ó?îI> ˘íΩ±äõ	∞
+∞ßEG·Í§÷”‹Á"	 >÷(I> ˙íΩ±äõ	±
+±®HK·Í§÷”‹Á"	 >÷(I> ˚íΩ±äõ	≤
+≤©NP·Í§÷”‹Á"	 >÷(I> ¸íΩ±äõ	≥
+≥™QR·Í§÷”‹Á"	 >÷(I> ˝íΩ±äõ	¥
+¥´SV·Í§÷”‹Á"	 >÷(I> ˇíΩ±äõ	µ
+µ¨WY·Í§÷”‹Á"	 >÷(G< √Œ¨±äõ	ï
+ïêU_‡Èê÷“ù˝"	‘2ÿ6F; ¥Œ¨±äõ	 
+«åBG‡Èê÷“Ïı"	ˆ3¢>F; ∂Œ¨±äõ	
+«çIL‡Èê÷“Ïı"	ˆ3¢>F; ƒŒ¨±äõ	
+∂ë9=‡Èê÷“Ïı"	ˆ3¢>F; ÍŒ¨±äõ	
+∂ñ>A‡Èê÷“Ïı"	ˆ3¢>F; Àœ¨±äõ	À
+Àæ>B⁄„÷“¢Û"	⁄˛@F; ﬁœ¨±äõ	ø
+øµCE⁄„÷“¢Û"	⁄˛@E: «œ¨±äõ	ò
+˝FJ⁄„÷“¢Û"	⁄˛@F; ‡ºΩ±äõ	Õ
+Õ¿-2‚Î)÷”®˙"	Ù@ä÷&x
+trips(Ä idorigin_stop_idorigin_stop_namedestination_stop_iddestination_stop_namedistanceduration"
+9"
+Smoo"
+Wick"
+Croft"
+Droman"
+Laid 1"
+Laid 4"
+Tongue"	
+Durness"	
+Melness"	
+Midtown"	
+Sheilig"
+
+Borgie 3"
+
+Skerry 1"
+
+Skerry 2"
+	Bettyhill"
+	Crask Inn"
+	Overscaig"
+	Rhiconich"
+	Rhitongue"
+	Skinnet 1"
+	Talmine 1"
+	Talmine 2"
+
+Armadale 1"
+
+Braetongue"
+
+Manse Road"
+Kinlochbervie"
+Strathnaver 6"
+Strathy Point"
+Oldshoremore 1"
+Oldshoremore 2"
+Balnakiel Village"
+Bettyhill library"
+Bettyhill Car Park"
+Farr Primary School"
+Kinlochbervie Docks"
+Durness Village Hall"
+Kinlochbervie garage"
+Tongue Primary School"
+Durness Primary School"
+Kinlochbervie Medical Centre"
+Kinlochbervie Primary School" 4" Ç" Çí" Ö" Üº" á" à" ä" ç" ç6" é" è
+" ë	" î" î" î" ï" ï8" ï§" ñ" ò" õ" õ6" ú	" úè" ù." û" û" ü" ü" ü" †" °" ¢" £" §" §" •" ¶" ®" ©" ´" ´" ¨" ¨" ≠" Ø" ±" ≤" ≤" ≥" ≥" ¥" µ" µ" ∂
+" ∂" ∑" ∑"" ∏" ∏Ä" π" π" π" º
+" Ω
+" æ" ø" ¿" ¿" ¡" ¡" √" ƒ2" ƒV" ≈" ∆" ∆%" ∆å" «" …"  M" Õ" –" “" ”" ‘" ’" ◊" €" ›" ›" ›" ﬁ" ﬁ" ﬂ" ‡" ‡" ·" ‚6" ‚Ö" „" Â" Ê
+" Ê" Á" Ë" Ë" Ë" Ëø" Í
+" Í" Î" Î
+" Ï
+" Ï" Ì" Ìø" Ó" Ô" Ô" " Ú" Û" ı	" ı
+" ˆ	" ˜
+" ˜¿" ˘" ˙" ˙" ˙_" ¸ú" ˝" ˇK7 eh§|}""	ºﬁr
+(0
+,` äJP;_"K	êÇí	
+!	3 !		
+8 >•M(NÑ""	ê®r
+"
+* +L%U0"	ÏB !	0 èM(O)∞Y"	êÇR
+ 
+$ 
+` VEJ3ê"K	ÜÙ!í 		 			%	e åK#Eç?"O	êÇ¢ 
+
+&
+ 
+
+  
+
+ ª TEÅü¶"£	ÜÙ!Ú  	$,!"
+D'!	/"!07(4H@6'!#"W %#
+
+9
+/
+>-1#	 " D[\'4*"	¯'∫" 2 F\'^$2Y"	˛'–b
+ 
+ ∏ I^$E.5"£	‰(Ú	3$>	6		$ &!X$" 3&?G3'/8!"0
+"C(	!+"# 
+
+  / vy[8ö"	¯(ÄR 		
+Ö °byÆp"o	¸(™¢'	 	$	 ,M)
+/		 )		!	(£ ù´]xî"ã	˙6»íC	7!7#	# A'	#k'I#
+)G! 1
+  		 '8	#	*	$
+6$		 	
+ 		 !6(	 -
++%(!1*)?#
++	F û´Ü
+su"/	¸6»¢#9;%-#	#!  m ì£´±Z"U	®6∆∫ 	 0#
+ "$ $
+.<&:$ = -Ç	¢z4"'	ƒ6¥Ç  * 1Ü
+qkÉ"	û6ä: 3 WHôd7"	 7∆b	@ ^ B#3¢ ëÅ≠&éi"â	Ü'Ïä 
+"&0  $ 
+
+  
+, 
+
+0	*+N 
+% 	
+ 	
+ 
+(		,$@)*2#$&.	  
+'"5 
+
+
+	 
+
+#	3
+#)
+$
+(7
+ 
+  	2 "H*	J$( l$
+
+4
+B $ $
+48 
+F"
+)
+, ©ô´6Ä"	ö7º:			.  © Rn"mØa"ì	Ú@ä"
+	 4Ç 
+
+($
+  64Y # -/+'G	 			5%+	O lmo@g";	ò<™“  
+  ,6&
+
+
+ 
+H 'd ßïà!{~"M	<ﬁö(,0.  $Z 	3#	#
+	'			 	3 G¨=CS"	Ã5†Ab7A#!	%?9#
+ 	 ä j/ :óA"u	ˆ3¢>Ç# $  
+	$:&@
+$"8B	∂ ¢
+G/#	 =;]A+I5G%G'		/1c1C')!. ãñn",X"	†A∫J	
+2 õà!ctr"	Ó?îZ
+* 
+† òÖHBQ"â	Ó?îä 
+
+($
+  64U # -#=-!!/
+ 	'$	%)	!º †≠&â <®"£	à7¥Ú	O
+ 
+?	*" 
+(# 	0". .$>. $V 	3#	#
+	'			 	™ áíñ™`"ë	∆>‘(∫03(7'!%
+)%$!	&?	 
+ 	 ˇ¬#1) ))	3#	#
+	'		 
+2 úâ 9fw"	Ó?îZ
+* 
+
